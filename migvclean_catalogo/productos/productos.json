@@ -1,0 +1,1906 @@
+[
+  {
+    "id": 1,
+    "nombre": "Apositos Cotidian Unico X20",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "apositos_cotidian_unico_x20.png",
+    "categoria": "Higiene personal"
+  },
+  {
+    "id": 2,
+    "nombre": "Detergente Aileda Ppara Diluir Blue 500ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "detergente_aileda_ppara_diluir_blue_500ml.png",
+    "categoria": "Detergentes"
+  },
+  {
+    "id": 3,
+    "nombre": "Detergente Ariel Doble Poder 1 8lt",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "detergente_ariel_doble_poder_1_8lt.png",
+    "categoria": "Detergentes"
+  },
+  {
+    "id": 4,
+    "nombre": "Detergente Bio Campos De Hielo 3l",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "detergente_bio_campos_de_hielo_3l.png",
+    "categoria": "Detergentes"
+  },
+  {
+    "id": 5,
+    "nombre": "Detergente Bio Desierto Florido 3l",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "detergente_bio_desierto_florido_3l.png",
+    "categoria": "Detergentes"
+  },
+  {
+    "id": 6,
+    "nombre": "Detergente Igeniz Para Diluir 500ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "detergente_igeniz_para_diluir_500ml.png",
+    "categoria": "Detergentes"
+  },
+  {
+    "id": 7,
+    "nombre": "Suavizante Poett Variedades 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_poett_variedades_01.png",
+    "categoria": "Suavizantes"
+  },
+  {
+    "id": 8,
+    "nombre": "Suavizante Poett Concentrado 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_poett_concentrado_01.png",
+    "categoria": "Suavizantes"
+  },
+  {
+    "id": 9,
+    "nombre": "Limpiador Aileda Variedades 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_aileda_variedades_01.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 10,
+    "nombre": "Limpiador Aileda Aromas 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_aileda_aromas_01.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 11,
+    "nombre": "Lavalozas Aileda Naranja 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "lavalozas_aileda_naranja_01.png",
+    "categoria": "Lavalozas"
+  },
+  {
+    "id": 12,
+    "nombre": "Lavalozas Aileda Verde 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "lavalozas_aileda_verde_01.png",
+    "categoria": "Lavalozas"
+  },
+  {
+    "id": 13,
+    "nombre": "Detergente Aileda Polvo 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "detergente_aileda_polvo_01.png",
+    "categoria": "Detergentes"
+  },
+  {
+    "id": 14,
+    "nombre": "Detergente Aileda Polvo 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "detergente_aileda_polvo_02.png",
+    "categoria": "Detergentes"
+  },
+  {
+    "id": 15,
+    "nombre": "Detergente Fuzol Variedad 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "detergente_fuzol_variedad_01.png",
+    "categoria": "Detergentes"
+  },
+  {
+    "id": 16,
+    "nombre": "Detergente Fuzol Variedad 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "detergente_fuzol_variedad_02.png",
+    "categoria": "Detergentes"
+  },
+  {
+    "id": 17,
+    "nombre": "Lavalozas Virginia 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "lavalozas_virginia_01.png",
+    "categoria": "Lavalozas"
+  },
+  {
+    "id": 18,
+    "nombre": "Lavalozas Virginia Verde 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "lavalozas_virginia_verde_01.png",
+    "categoria": "Lavalozas"
+  },
+  {
+    "id": 19,
+    "nombre": "Limpiador Clorinda Gel 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_clorinda_gel_01.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 20,
+    "nombre": "Limpiador Clorinda Gel 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_clorinda_gel_02.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 21,
+    "nombre": "Limpiador Clorinda Gel 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_clorinda_gel_03.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 22,
+    "nombre": "Limpiador Clorinda Gel 04",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_clorinda_gel_04.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 23,
+    "nombre": "Cloro Clorox Express 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "cloro_clorox_express_01.png",
+    "categoria": "Cloros y desinfectantes"
+  },
+  {
+    "id": 24,
+    "nombre": "Cloro Clorox Express 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "cloro_clorox_express_02.png",
+    "categoria": "Cloros y desinfectantes"
+  },
+  {
+    "id": 25,
+    "nombre": "Limpiador Igenix 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_igenix_01.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 26,
+    "nombre": "Limpiador Igenix 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_igenix_02.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 27,
+    "nombre": "Limpiador Igenix 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_igenix_03.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 28,
+    "nombre": "Limpiador Multiuso Variedades 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_multiuso_variedades_01.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 29,
+    "nombre": "Cloro Gel Impeke 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "cloro_gel_impeke_01.png",
+    "categoria": "Cloros y desinfectantes"
+  },
+  {
+    "id": 30,
+    "nombre": "Cloro Gel Impeke 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "cloro_gel_impeke_02.png",
+    "categoria": "Cloros y desinfectantes"
+  },
+  {
+    "id": 31,
+    "nombre": "Cloro Gel Impeke 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "cloro_gel_impeke_03.png",
+    "categoria": "Cloros y desinfectantes"
+  },
+  {
+    "id": 32,
+    "nombre": "Bolsa Basura Aileda 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "bolsa_basura_aileda_01.png",
+    "categoria": "Bolsas"
+  },
+  {
+    "id": 33,
+    "nombre": "Pastillas Lavavajillas 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pastillas_lavavajillas_01.png",
+    "categoria": "Lavavajillas"
+  },
+  {
+    "id": 34,
+    "nombre": "Pastillas Lavavajillas 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pastillas_lavavajillas_02.png",
+    "categoria": "Lavavajillas"
+  },
+  {
+    "id": 35,
+    "nombre": "Pastillas Lavavajillas Igenix 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pastillas_lavavajillas_igenix_01.png",
+    "categoria": "Lavavajillas"
+  },
+  {
+    "id": 36,
+    "nombre": "Pastillas Lavavajillas Excell 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pastillas_lavavajillas_excell_01.png",
+    "categoria": "Lavavajillas"
+  },
+  {
+    "id": 37,
+    "nombre": "Limpiador Inodoro Pato 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_inodoro_pato_01.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 38,
+    "nombre": "Limpiador Inodoro Pato 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_inodoro_pato_02.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 39,
+    "nombre": "Limpiador Inodoro Pato 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_inodoro_pato_03.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 40,
+    "nombre": "Toalla Humeda Don Ahorrito 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toalla_humeda_don_ahorrito_01.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 41,
+    "nombre": "Toalla Humeda Don Ahorrito 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toalla_humeda_don_ahorrito_02.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 42,
+    "nombre": "Toalla Humeda Don Ahorrito 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toalla_humeda_don_ahorrito_03.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 43,
+    "nombre": "Toalla Desinfectante Virutex 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toalla_desinfectante_virutex_01.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 44,
+    "nombre": "Toalla Desinfectante Virutex 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toalla_desinfectante_virutex_02.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 45,
+    "nombre": "Toalla Limpieza Virutex 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toalla_limpieza_virutex_01.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 46,
+    "nombre": "Trapero Humedo Excell 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "trapero_humedo_excell_01.png",
+    "categoria": "Traperos"
+  },
+  {
+    "id": 47,
+    "nombre": "Trapero Humedo Excell 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "trapero_humedo_excell_02.png",
+    "categoria": "Traperos"
+  },
+  {
+    "id": 48,
+    "nombre": "Trapero Humedo Aileda 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "trapero_humedo_aileda_01.png",
+    "categoria": "Traperos"
+  },
+  {
+    "id": 49,
+    "nombre": "Trapero Humedo Aileda 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "trapero_humedo_aileda_02.png",
+    "categoria": "Traperos"
+  },
+  {
+    "id": 50,
+    "nombre": "Trapero Humedo Aileda 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "trapero_humedo_aileda_03.png",
+    "categoria": "Traperos"
+  },
+  {
+    "id": 51,
+    "nombre": "Jabon Liquido Le Sancy 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_le_sancy_01.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 52,
+    "nombre": "Jabon Liquido Le Sancy 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_le_sancy_02.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 53,
+    "nombre": "Jabon Liquido Le Sancy 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_le_sancy_03.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 54,
+    "nombre": "Jabon Liquido Aileda 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_aileda_01.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 55,
+    "nombre": "Jabon Liquido Aileda 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_aileda_02.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 56,
+    "nombre": "Jabon Liquido Aileda 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_aileda_03.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 57,
+    "nombre": "Jabon Liquido Aileda 04",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_aileda_04.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 58,
+    "nombre": "Jabon Liquido Aileda 05",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_aileda_05.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 59,
+    "nombre": "Jabon Liquido Aileda 06",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_aileda_06.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 60,
+    "nombre": "Jabon Liquido Aileda 07",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_aileda_07.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 61,
+    "nombre": "Jabon Liquido Aileda 08",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_aileda_08.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 62,
+    "nombre": "Jabon Liquido Repuesto 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_repuesto_01.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 63,
+    "nombre": "Jabon Liquido Repuesto 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_repuesto_02.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 64,
+    "nombre": "Jabon Liquido Repuesto 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_repuesto_03.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 65,
+    "nombre": "Jabon Liquido Variedades 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_variedades_01.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 66,
+    "nombre": "Jabon Liquido Sin Identificar 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_sin_identificar_01.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 67,
+    "nombre": "Jabon Liquido Sin Identificar 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_sin_identificar_02.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 68,
+    "nombre": "Jabon Liquido Sin Identificar 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_sin_identificar_03.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 69,
+    "nombre": "Jabon Liquido Sin Identificar 04",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_sin_identificar_04.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 70,
+    "nombre": "Jabon Liquido Variedades 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_variedades_02.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 71,
+    "nombre": "Jabon Liquido Variedades 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jabon_liquido_variedades_03.png",
+    "categoria": "Jabones"
+  },
+  {
+    "id": 72,
+    "nombre": "Limpiador Aromatico Variedad 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_aromatico_variedad_01.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 73,
+    "nombre": "Limpiador Aromatico Variedad 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_aromatico_variedad_02.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 74,
+    "nombre": "Toallas Higienicas Nosotras 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_nosotras_01.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 75,
+    "nombre": "Toallas Higienicas Nosotras 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_nosotras_02.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 76,
+    "nombre": "Toallas Higienicas Nosotras 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_nosotras_03.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 77,
+    "nombre": "Toallas Higienicas Nosotras 04",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_nosotras_04.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 78,
+    "nombre": "Toallas Higienicas Nosotras 05",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_nosotras_05.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 79,
+    "nombre": "Toallas Higienicas Nosotras 06",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_nosotras_06.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 80,
+    "nombre": "Protectores Diarios Nosotras 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "protectores_diarios_nosotras_01.png",
+    "categoria": "Higiene personal"
+  },
+  {
+    "id": 81,
+    "nombre": "Protectores Diarios Nosotras 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "protectores_diarios_nosotras_02.png",
+    "categoria": "Higiene personal"
+  },
+  {
+    "id": 82,
+    "nombre": "Toallas Higienicas Ladysoft 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_ladysoft_01.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 83,
+    "nombre": "Toallas Higienicas Ladysoft 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_ladysoft_02.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 84,
+    "nombre": "Toallas Higienicas Ladysoft 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_ladysoft_03.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 85,
+    "nombre": "Toallas Higienicas Ladysoft 04",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_ladysoft_04.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 86,
+    "nombre": "Toallas Higienicas Ladysoft 05",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_ladysoft_05.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 87,
+    "nombre": "Toallas Higienicas Ladysoft 06",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_ladysoft_06.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 88,
+    "nombre": "Toallas Higienicas Ladysoft 07",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_ladysoft_07.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 89,
+    "nombre": "Toallas Higienicas Ladysoft 08",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_ladysoft_08.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 90,
+    "nombre": "Toallas Higienicas Ladysoft 09",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "toallas_higienicas_ladysoft_09.png",
+    "categoria": "Toallas y paños"
+  },
+  {
+    "id": 91,
+    "nombre": "Tazas Promocionales 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tazas_promocionales_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 92,
+    "nombre": "Vasos Termicos Promocionales 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_termicos_promocionales_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 93,
+    "nombre": "Tapas Para Termo 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tapas_para_termo_01.png",
+    "categoria": "Otros productos"
+  },
+  {
+    "id": 94,
+    "nombre": "Bombillas Reutilizables 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "bombillas_reutilizables_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 95,
+    "nombre": "Vasos Termicos 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_termicos_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 96,
+    "nombre": "Vaso Termico Promocional 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vaso_termico_promocional_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 97,
+    "nombre": "Vaso Alargado Promocional 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vaso_alargado_promocional_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 98,
+    "nombre": "Vaso Alargado Promocional 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vaso_alargado_promocional_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 99,
+    "nombre": "Vasos De Vidrio 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_de_vidrio_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 100,
+    "nombre": "Tazas Apilables 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tazas_apilables_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 101,
+    "nombre": "Tazas Apilables 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tazas_apilables_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 102,
+    "nombre": "Vaso Termico 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vaso_termico_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 103,
+    "nombre": "Bolso Promocional 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "bolso_promocional_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 104,
+    "nombre": "Set Promocional 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "set_promocional_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 105,
+    "nombre": "Vajilla Promocional 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vajilla_promocional_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 106,
+    "nombre": "Vajilla Promocional 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vajilla_promocional_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 107,
+    "nombre": "Vajilla Promocional 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vajilla_promocional_03.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 108,
+    "nombre": "Vajilla Promocional 04",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vajilla_promocional_04.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 109,
+    "nombre": "Cubiertos Infantiles 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "cubiertos_infantiles_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 110,
+    "nombre": "Cubiertos Infantiles 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "cubiertos_infantiles_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 111,
+    "nombre": "Tazas Promocionales 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tazas_promocionales_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 112,
+    "nombre": "Taza Termica 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_termica_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 113,
+    "nombre": "Jarro Termico 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "jarro_termico_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 114,
+    "nombre": "Vasos De Cerveza 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_de_cerveza_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 115,
+    "nombre": "Vasos De Cerveza 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_de_cerveza_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 116,
+    "nombre": "Botellas Infantiles 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botellas_infantiles_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 117,
+    "nombre": "Botellas Infantiles 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botellas_infantiles_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 118,
+    "nombre": "Botellas Infantiles 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botellas_infantiles_03.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 119,
+    "nombre": "Botellas Infantiles 04",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botellas_infantiles_04.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 120,
+    "nombre": "Vasos Termicos 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_termicos_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 121,
+    "nombre": "Botellas Termicas 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botellas_termicas_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 122,
+    "nombre": "Taza Infantil 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_infantil_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 123,
+    "nombre": "Taza Infantil 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_infantil_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 124,
+    "nombre": "Vaso Infantil Con Tapa 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vaso_infantil_con_tapa_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 125,
+    "nombre": "Vaso Infantil Con Tapa 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vaso_infantil_con_tapa_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 126,
+    "nombre": "Taza Infantil 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_infantil_03.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 127,
+    "nombre": "Vasos Infantiles 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_infantiles_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 128,
+    "nombre": "Vasos Infantiles 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_infantiles_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 129,
+    "nombre": "Tazas Infantiles 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tazas_infantiles_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 130,
+    "nombre": "Vasos Infantiles 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_infantiles_03.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 131,
+    "nombre": "Contenedores Pequenos 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "contenedores_pequenos_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 132,
+    "nombre": "Accesorios Infantiles 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "accesorios_infantiles_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 133,
+    "nombre": "Accesorios Infantiles 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "accesorios_infantiles_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 134,
+    "nombre": "Botellas Deportivas 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botellas_deportivas_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 135,
+    "nombre": "Contenedores Plasticos 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "contenedores_plasticos_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 136,
+    "nombre": "Botellas Infantiles 05",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botellas_infantiles_05.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 137,
+    "nombre": "Botellas Infantiles 06",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botellas_infantiles_06.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 138,
+    "nombre": "Botellas Infantiles 07",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botellas_infantiles_07.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 139,
+    "nombre": "Botellas Contenedoras 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botellas_contenedoras_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 140,
+    "nombre": "Botellas Deportivas 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botellas_deportivas_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 141,
+    "nombre": "Vaso Infantil Con Tapa 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vaso_infantil_con_tapa_03.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 142,
+    "nombre": "Botella Infantil 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botella_infantil_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 143,
+    "nombre": "Botella Infantil 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botella_infantil_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 144,
+    "nombre": "Botella Infantil 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "botella_infantil_03.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 145,
+    "nombre": "Taza Infantil 04",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_infantil_04.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 146,
+    "nombre": "Taza Infantil 05",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_infantil_05.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 147,
+    "nombre": "Taza Infantil 06",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_infantil_06.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 148,
+    "nombre": "Taza Infantil 07",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_infantil_07.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 149,
+    "nombre": "Recipientes Para Colacion 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "recipientes_para_colacion_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 150,
+    "nombre": "Recipientes Para Colacion 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "recipientes_para_colacion_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 151,
+    "nombre": "Recipientes Para Colacion 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "recipientes_para_colacion_03.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 152,
+    "nombre": "Contenedores Plasticos 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "contenedores_plasticos_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 153,
+    "nombre": "Contenedores Plasticos 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "contenedores_plasticos_03.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 154,
+    "nombre": "Contenedores Plasticos 04",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "contenedores_plasticos_04.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 155,
+    "nombre": "Contenedores Plasticos 05",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "contenedores_plasticos_05.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 156,
+    "nombre": "Contenedores Plasticos 06",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "contenedores_plasticos_06.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 157,
+    "nombre": "Contenedores Plasticos 07",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "contenedores_plasticos_07.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 158,
+    "nombre": "Contenedores Plasticos 08",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "contenedores_plasticos_08.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 159,
+    "nombre": "Contenedores Plasticos 09",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "contenedores_plasticos_09.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 160,
+    "nombre": "Contenedores Plasticos 10",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "contenedores_plasticos_10.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 161,
+    "nombre": "Tazas Colores 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tazas_colores_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 162,
+    "nombre": "Tazas Promocionales 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tazas_promocionales_03.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 163,
+    "nombre": "Tazas Decorativas 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tazas_decorativas_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 164,
+    "nombre": "Tazas Decorativas 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tazas_decorativas_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 165,
+    "nombre": "Tazas Infantiles 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tazas_infantiles_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 166,
+    "nombre": "Taza Infantil 08",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_infantil_08.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 167,
+    "nombre": "Tazas Colores 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tazas_colores_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 168,
+    "nombre": "Taza Decorativa 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_decorativa_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 169,
+    "nombre": "Taza Infantil 09",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_infantil_09.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 170,
+    "nombre": "Taza Infantil 10",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_infantil_10.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 171,
+    "nombre": "Taza Infantil 11",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "taza_infantil_11.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 172,
+    "nombre": "Tazas Decorativas 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "tazas_decorativas_03.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 173,
+    "nombre": "Vasos Con Tapa Y Bombilla 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_con_tapa_y_bombilla_01.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 174,
+    "nombre": "Vasos Con Tapa Y Bombilla 02",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_con_tapa_y_bombilla_02.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 175,
+    "nombre": "Vasos Con Tapa Y Bombilla 03",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_con_tapa_y_bombilla_03.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 176,
+    "nombre": "Vasos Con Tapa Y Bombilla 04",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "vasos_con_tapa_y_bombilla_04.png",
+    "categoria": "Hogar y accesorios"
+  },
+  {
+    "id": 177,
+    "nombre": "Producto Sin Identificar 91 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "producto_sin_identificar_91_01.png",
+    "categoria": "Por identificar"
+  },
+  {
+    "id": 178,
+    "nombre": "Producto Sin Identificar 92 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "producto_sin_identificar_92_01.png",
+    "categoria": "Por identificar"
+  },
+  {
+    "id": 179,
+    "nombre": "Producto Sin Identificar 93 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "producto_sin_identificar_93_01.png",
+    "categoria": "Por identificar"
+  },
+  {
+    "id": 180,
+    "nombre": "Producto Sin Identificar 94 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "producto_sin_identificar_94_01.png",
+    "categoria": "Por identificar"
+  },
+  {
+    "id": 181,
+    "nombre": "Producto Sin Identificar 95 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "producto_sin_identificar_95_01.png",
+    "categoria": "Por identificar"
+  },
+  {
+    "id": 182,
+    "nombre": "Producto Sin Identificar 96 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "producto_sin_identificar_96_01.png",
+    "categoria": "Por identificar"
+  },
+  {
+    "id": 183,
+    "nombre": "Producto Sin Identificar 97 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "producto_sin_identificar_97_01.png",
+    "categoria": "Por identificar"
+  },
+  {
+    "id": 184,
+    "nombre": "Producto Sin Identificar 98 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "producto_sin_identificar_98_01.png",
+    "categoria": "Por identificar"
+  },
+  {
+    "id": 185,
+    "nombre": "Producto Sin Identificar 99 01",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "producto_sin_identificar_99_01.png",
+    "categoria": "Por identificar"
+  },
+  {
+    "id": 186,
+    "nombre": "Limpiador En Crema Alileda 750gr",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_en_crema_alileda_750gr.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 187,
+    "nombre": "Limpiador En Crema Cif 500ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_en_crema_cif_500ml.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 188,
+    "nombre": "Limpiador En Crema Cif Limon 500ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_en_crema_cif_limon_500ml.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 189,
+    "nombre": "Limpiador En Crema Wyn 750gr",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiador_en_crema_wyn_750gr.png",
+    "categoria": "Limpiadores"
+  },
+  {
+    "id": 190,
+    "nombre": "Limpiapisos Excel Limon 900ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "limpiapisos_excel_limon_900ml.png",
+    "categoria": "Otros productos"
+  },
+  {
+    "id": 191,
+    "nombre": "Lustramueble Aileda 250ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "lustramueble_aileda_250ml.png",
+    "categoria": "Otros productos"
+  },
+  {
+    "id": 192,
+    "nombre": "Lustramueble Biodegradable 250ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "lustramueble_biodegradable_250ml.png",
+    "categoria": "Otros productos"
+  },
+  {
+    "id": 193,
+    "nombre": "Lustramueble Excell 250ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "lustramueble_excell_250ml.png",
+    "categoria": "Otros productos"
+  },
+  {
+    "id": 194,
+    "nombre": "Lustramueble Lavanda Virginia 250ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "lustramueble_lavanda_virginia_250ml.png",
+    "categoria": "Otros productos"
+  },
+  {
+    "id": 195,
+    "nombre": "Lustramueble Vainilla Virginia 250ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "lustramueble_vainilla_virginia_250ml.png",
+    "categoria": "Otros productos"
+  },
+  {
+    "id": 196,
+    "nombre": "Noble 22mt X6",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "noble_22mt_x6.png",
+    "categoria": "Papeles"
+  },
+  {
+    "id": 197,
+    "nombre": "Noble 23mt X6",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "noble_23mt_x6.png",
+    "categoria": "Papeles"
+  },
+  {
+    "id": 198,
+    "nombre": "Nova X3",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "nova_x3.png",
+    "categoria": "Papeles"
+  },
+  {
+    "id": 199,
+    "nombre": "Nova Xl X1",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "nova_xl_x1.png",
+    "categoria": "Papeles"
+  },
+  {
+    "id": 200,
+    "nombre": "Omo Liquido Quickwash Oudor 1 8lt",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "omo_liquido_quickwash_oudor_1_8lt.png",
+    "categoria": "Otros productos"
+  },
+  {
+    "id": 201,
+    "nombre": "Omo Liquido Quickwash Speed 1 8lt",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "omo_liquido_quickwash_speed_1_8lt.png",
+    "categoria": "Otros productos"
+  },
+  {
+    "id": 202,
+    "nombre": "Omo Piel Sensible Para Diluir 500ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "omo_piel_sensible_para_diluir_500ml.png",
+    "categoria": "Otros productos"
+  },
+  {
+    "id": 203,
+    "nombre": "Omo Ultra Concentrado Para Diluir 500ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "omo_ultra_concentrado_para_diluir_500ml.png",
+    "categoria": "Otros productos"
+  },
+  {
+    "id": 204,
+    "nombre": "Omo Ultra Power 400ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "omo_ultra_power_400ml.png",
+    "categoria": "Otros productos"
+  },
+  {
+    "id": 205,
+    "nombre": "Ovella 50mt X4",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "ovella_50mt_x4.png",
+    "categoria": "Papeles"
+  },
+  {
+    "id": 206,
+    "nombre": "Ovella Xl X1",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "ovella_xl_x1.png",
+    "categoria": "Papeles"
+  },
+  {
+    "id": 207,
+    "nombre": "Papel Absorbente Abolengo X3",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "papel_absorbente_abolengo_x3.png",
+    "categoria": "Papeles"
+  },
+  {
+    "id": 208,
+    "nombre": "Papel Absorbente Abolengo Xl X1",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "papel_absorbente_abolengo_xl_x1.png",
+    "categoria": "Papeles"
+  },
+  {
+    "id": 209,
+    "nombre": "Papel Higienico Confort 22mt X4",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "papel_higienico_confort_22mt_x4.png",
+    "categoria": "Papeles"
+  },
+  {
+    "id": 210,
+    "nombre": "Papel Higienico Elite 50mt X4",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "papel_higienico_elite_50mt_x4.png",
+    "categoria": "Papeles"
+  },
+  {
+    "id": 211,
+    "nombre": "Papel Higienico Favorita 50mt X4",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "papel_higienico_favorita_50mt_x4.png",
+    "categoria": "Papeles"
+  },
+  {
+    "id": 212,
+    "nombre": "Pa Ales Adulto Emumed G X20",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pa_ales_adulto_emumed_g_x20.png",
+    "categoria": "Pañales"
+  },
+  {
+    "id": 213,
+    "nombre": "Pa Ales Adulto Emumed M X20",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pa_ales_adulto_emumed_m_x20.png",
+    "categoria": "Pañales"
+  },
+  {
+    "id": 214,
+    "nombre": "Pa Ales Babysec Mediano X20",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pa_ales_babysec_mediano_x20.png",
+    "categoria": "Pañales"
+  },
+  {
+    "id": 215,
+    "nombre": "Pa Ales Babysec Peque O X20",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pa_ales_babysec_peque_o_x20.png",
+    "categoria": "Pañales"
+  },
+  {
+    "id": 216,
+    "nombre": "Pa Ales Babysec X18 Grandes",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pa_ales_babysec_x18_grandes.png",
+    "categoria": "Pañales"
+  },
+  {
+    "id": 217,
+    "nombre": "Pa Ales Babysec Xg X14",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pa_ales_babysec_xg_x14.png",
+    "categoria": "Pañales"
+  },
+  {
+    "id": 218,
+    "nombre": "Pa Ales Babysec Xxg X14",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pa_ales_babysec_xxg_x14.png",
+    "categoria": "Pañales"
+  },
+  {
+    "id": 219,
+    "nombre": "Pa Ales Babysec Xxxg X14",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pa_ales_babysec_xxxg_x14.png",
+    "categoria": "Pañales"
+  },
+  {
+    "id": 220,
+    "nombre": "Pa Ales Para Adulto Cotidian Incontinencia Fuerte G X20",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pa_ales_para_adulto_cotidian_incontinencia_fuerte_g_x20.png",
+    "categoria": "Pañales"
+  },
+  {
+    "id": 221,
+    "nombre": "Pa Ales Para Adulto Cotidian Incontinencia Fuerte M X20",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "pa_ales_para_adulto_cotidian_incontinencia_fuerte_m_x20.png",
+    "categoria": "Pañales"
+  },
+  {
+    "id": 222,
+    "nombre": "Ropa Interior Desechable Cotidian G Y Xg X16",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "ropa_interior_desechable_cotidian_g_y_xg_x16.png",
+    "categoria": "Higiene personal"
+  },
+  {
+    "id": 223,
+    "nombre": "Ropa Interior Desechable Cotidian Pm X16",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "ropa_interior_desechable_cotidian_pm_x16.png",
+    "categoria": "Higiene personal"
+  },
+  {
+    "id": 224,
+    "nombre": "Ropa Interior Desechable Emumed G X18",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "ropa_interior_desechable_emumed_g_x18.png",
+    "categoria": "Higiene personal"
+  },
+  {
+    "id": 225,
+    "nombre": "Ropa Interior Desechable Emumed M X18",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "ropa_interior_desechable_emumed_m_x18.png",
+    "categoria": "Higiene personal"
+  },
+  {
+    "id": 226,
+    "nombre": "Ropa Interior Desechable Mujer G Y Xg X16",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "ropa_interior_desechable_mujer_g_y_xg_x16.png",
+    "categoria": "Higiene personal"
+  },
+  {
+    "id": 227,
+    "nombre": "Scott Amoras X6",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "scott_amoras_x6.png",
+    "categoria": "Papeles"
+  },
+  {
+    "id": 228,
+    "nombre": "Suavizante Aileda Classic 1lt",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_aileda_classic_1lt.png",
+    "categoria": "Suavizantes"
+  },
+  {
+    "id": 229,
+    "nombre": "Suavizante Aloe Vera 1lt",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_aloe_vera_1lt.png",
+    "categoria": "Suavizantes"
+  },
+  {
+    "id": 230,
+    "nombre": "Suavizante Comfort Energia Floral 500ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_comfort_energia_floral_500ml.png",
+    "categoria": "Suavizantes"
+  },
+  {
+    "id": 231,
+    "nombre": "Suavizante Comfort Frescor Intenso 1lt",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_comfort_frescor_intenso_1lt.png",
+    "categoria": "Suavizantes"
+  },
+  {
+    "id": 232,
+    "nombre": "Suavizante Comfort Lavanda 500ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_comfort_lavanda_500ml.png",
+    "categoria": "Suavizantes"
+  },
+  {
+    "id": 233,
+    "nombre": "Suavizante Downy Brisa De Verano 350ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_downy_brisa_de_verano_350ml.png",
+    "categoria": "Suavizantes"
+  },
+  {
+    "id": 234,
+    "nombre": "Suavizante Downy Brisa De Verano 500ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_downy_brisa_de_verano_500ml.png",
+    "categoria": "Suavizantes"
+  },
+  {
+    "id": 235,
+    "nombre": "Suavizante Downy Brisa Tropical 350ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_downy_brisa_tropical_350ml.png",
+    "categoria": "Suavizantes"
+  },
+  {
+    "id": 236,
+    "nombre": "Suavizante Downy Brisa Tropical 500ml",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_downy_brisa_tropical_500ml.png",
+    "categoria": "Suavizantes"
+  },
+  {
+    "id": 237,
+    "nombre": "Suavizante Soft Clasico 1lt",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_soft_clasico_1lt.png",
+    "categoria": "Suavizantes"
+  },
+  {
+    "id": 238,
+    "nombre": "Suavizante Soft Piel Sensible 1lt",
+    "descripcion": "",
+    "precio": null,
+    "imagen": "suavizante_soft_piel_sensible_1lt.png",
+    "categoria": "Suavizantes"
+  }
+]

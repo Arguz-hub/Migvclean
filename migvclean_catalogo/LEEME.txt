@@ -1,0 +1,10 @@
+MIGVClean - catalogo inicial
+
+Contenido:
+- imagenes/productos/: 238 imagenes PNG
+- productos/productos.json: catalogo con nombres inferidos de los archivos, categorias aproximadas y precios null (pendientes).
+
+Sube las carpetas imagenes y productos a la raiz del repositorio GitHub, junto a index.html.
+Las rutas esperadas son ./imagenes/productos/NOMBRE.png y ./productos/productos.json
+
+Revisa los nombres/categorias antes de publicar. Algunos productos quedan como Por identificar u Otros productos. No se han inventado precios ni descripciones.
