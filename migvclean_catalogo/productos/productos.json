@@ -1,1906 +1,2511 @@
 [
   {
     "id": 1,
-    "nombre": "Apositos Cotidian Unico X20",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Apósitos Cotidian Unico X20",
+    "precio": 4000,
     "imagen": "apositos_cotidian_unico_x20.png",
-    "categoria": "Higiene personal"
+    "categoria": "Higiene personal",
+    "pagina": 13,
+    "opciones": []
   },
   {
     "id": 2,
-    "nombre": "Detergente Aileda Ppara Diluir Blue 500ml",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Detergente Aileda para Diluir Blue 500ml",
+    "precio": 2890,
     "imagen": "detergente_aileda_ppara_diluir_blue_500ml.png",
-    "categoria": "Detergentes"
+    "categoria": "Detergentes",
+    "pagina": 7,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 8670
+      },
+      {
+        "nombre": "Pack x12",
+        "precio": 32680
+      }
+    ]
   },
   {
     "id": 3,
-    "nombre": "Detergente Ariel Doble Poder 1 8lt",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Detergente Ariel Doble Poder 1,8 L",
+    "precio": 12500,
     "imagen": "detergente_ariel_doble_poder_1_8lt.png",
-    "categoria": "Detergentes"
+    "categoria": "Detergentes",
+    "pagina": 7,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 30500
+      }
+    ]
   },
   {
     "id": 4,
     "nombre": "Detergente Bio Campos De Hielo 3l",
-    "descripcion": "",
-    "precio": null,
+    "precio": 5590,
     "imagen": "detergente_bio_campos_de_hielo_3l.png",
-    "categoria": "Detergentes"
+    "categoria": "Detergentes",
+    "pagina": 7,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 16770
+      }
+    ]
   },
   {
     "id": 5,
     "nombre": "Detergente Bio Desierto Florido 3l",
-    "descripcion": "",
-    "precio": null,
+    "precio": 5590,
     "imagen": "detergente_bio_desierto_florido_3l.png",
-    "categoria": "Detergentes"
+    "categoria": "Detergentes",
+    "pagina": 7,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 16770
+      }
+    ]
   },
   {
     "id": 6,
-    "nombre": "Detergente Igeniz Para Diluir 500ml",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Detergente Igenix Para Diluir 500ml",
+    "precio": 3400,
     "imagen": "detergente_igeniz_para_diluir_500ml.png",
-    "categoria": "Detergentes"
+    "categoria": "Detergentes",
+    "pagina": 6,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 10000
+      },
+      {
+        "nombre": "Pack x12",
+        "precio": 35200
+      }
+    ]
   },
   {
     "id": 7,
-    "nombre": "Suavizante Poett Variedades 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Poett · modelo 1",
+    "precio": 2150,
     "imagen": "suavizante_poett_variedades_01.png",
-    "categoria": "Suavizantes"
+    "categoria": "Limpiapisos",
+    "pagina": 15,
+    "opciones": []
   },
   {
     "id": 8,
-    "nombre": "Suavizante Poett Concentrado 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Poett · modelo 2",
+    "precio": 2150,
     "imagen": "suavizante_poett_concentrado_01.png",
-    "categoria": "Suavizantes"
+    "categoria": "Limpiapisos",
+    "pagina": 15,
+    "opciones": []
   },
   {
     "id": 9,
-    "nombre": "Limpiador Aileda Variedades 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Aileda · aromas surtidos",
+    "precio": 2300,
     "imagen": "limpiador_aileda_variedades_01.png",
-    "categoria": "Limpiadores"
+    "categoria": "Limpiapisos",
+    "pagina": 16,
+    "opciones": []
   },
   {
     "id": 10,
-    "nombre": "Limpiador Aileda Aromas 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Igenix · aromas surtidos",
+    "precio": 2000,
     "imagen": "limpiador_aileda_aromas_01.png",
-    "categoria": "Limpiadores"
+    "categoria": "Limpiapisos",
+    "pagina": 16,
+    "opciones": []
   },
   {
     "id": 11,
     "nombre": "Lavalozas Aileda Naranja 01",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3690,
     "imagen": "lavalozas_aileda_naranja_01.png",
-    "categoria": "Lavalozas"
+    "categoria": "Lavalozas",
+    "pagina": 17,
+    "opciones": []
   },
   {
     "id": 12,
     "nombre": "Lavalozas Aileda Verde 01",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3690,
     "imagen": "lavalozas_aileda_verde_01.png",
-    "categoria": "Lavalozas"
+    "categoria": "Lavalozas",
+    "pagina": 17,
+    "opciones": []
   },
   {
     "id": 13,
-    "nombre": "Detergente Aileda Polvo 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Lavalozas Aileda recarga · modelo 1",
+    "precio": 3100,
     "imagen": "detergente_aileda_polvo_01.png",
-    "categoria": "Detergentes"
+    "categoria": "Lavalozas",
+    "pagina": 17,
+    "opciones": []
   },
   {
     "id": 14,
-    "nombre": "Detergente Aileda Polvo 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Lavalozas Aileda recarga · modelo 2",
+    "precio": 3100,
     "imagen": "detergente_aileda_polvo_02.png",
-    "categoria": "Detergentes"
+    "categoria": "Lavalozas",
+    "pagina": 17,
+    "opciones": []
   },
   {
     "id": 15,
-    "nombre": "Detergente Fuzol Variedad 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Lavalozas Fuzol · modelo 1",
+    "precio": 2000,
     "imagen": "detergente_fuzol_variedad_01.png",
-    "categoria": "Detergentes"
+    "categoria": "Lavalozas",
+    "pagina": 17,
+    "opciones": []
   },
   {
     "id": 16,
-    "nombre": "Detergente Fuzol Variedad 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Lavalozas Fuzol · modelo 2",
+    "precio": 2000,
     "imagen": "detergente_fuzol_variedad_02.png",
-    "categoria": "Detergentes"
+    "categoria": "Lavalozas",
+    "pagina": 17,
+    "opciones": []
   },
   {
     "id": 17,
     "nombre": "Lavalozas Virginia 01",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2000,
     "imagen": "lavalozas_virginia_01.png",
-    "categoria": "Lavalozas"
+    "categoria": "Lavalozas",
+    "pagina": 17,
+    "opciones": []
   },
   {
     "id": 18,
     "nombre": "Lavalozas Virginia Verde 01",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2000,
     "imagen": "lavalozas_virginia_verde_01.png",
-    "categoria": "Lavalozas"
+    "categoria": "Lavalozas",
+    "pagina": 17,
+    "opciones": []
   },
   {
     "id": 19,
-    "nombre": "Limpiador Clorinda Gel 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Cloro gel Clorinda · modelo 1",
+    "precio": 2200,
     "imagen": "limpiador_clorinda_gel_01.png",
-    "categoria": "Limpiadores"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 18,
+    "opciones": []
   },
   {
     "id": 20,
-    "nombre": "Limpiador Clorinda Gel 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Cloro gel Clorinda · modelo 2",
+    "precio": 2200,
     "imagen": "limpiador_clorinda_gel_02.png",
-    "categoria": "Limpiadores"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 18,
+    "opciones": []
   },
   {
     "id": 21,
-    "nombre": "Limpiador Clorinda Gel 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Cloro gel Clorinda · modelo 3",
+    "precio": 2200,
     "imagen": "limpiador_clorinda_gel_03.png",
-    "categoria": "Limpiadores"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 18,
+    "opciones": []
   },
   {
     "id": 22,
-    "nombre": "Limpiador Clorinda Gel 04",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Cloro gel Clorinda · modelo 4",
+    "precio": 2200,
     "imagen": "limpiador_clorinda_gel_04.png",
-    "categoria": "Limpiadores"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 18,
+    "opciones": []
   },
   {
     "id": 23,
-    "nombre": "Cloro Clorox Express 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Clorox Expert cloro gel · modelo 1",
+    "precio": 3000,
     "imagen": "cloro_clorox_express_01.png",
-    "categoria": "Cloros y desinfectantes"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 18,
+    "opciones": []
   },
   {
     "id": 24,
-    "nombre": "Cloro Clorox Express 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Clorox Expert cloro gel · modelo 2",
+    "precio": 3000,
     "imagen": "cloro_clorox_express_02.png",
-    "categoria": "Cloros y desinfectantes"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 18,
+    "opciones": []
   },
   {
     "id": 25,
-    "nombre": "Limpiador Igenix 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Cloro gel Igenix · modelo 1",
+    "precio": 2350,
     "imagen": "limpiador_igenix_01.png",
-    "categoria": "Limpiadores"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 19,
+    "opciones": []
   },
   {
     "id": 26,
-    "nombre": "Limpiador Igenix 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Cloro gel Igenix · modelo 2",
+    "precio": 2350,
     "imagen": "limpiador_igenix_02.png",
-    "categoria": "Limpiadores"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 19,
+    "opciones": []
   },
   {
     "id": 27,
-    "nombre": "Limpiador Igenix 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Cloro gel Igenix · modelo 3",
+    "precio": 2350,
     "imagen": "limpiador_igenix_03.png",
-    "categoria": "Limpiadores"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 19,
+    "opciones": []
   },
   {
     "id": 28,
-    "nombre": "Limpiador Multiuso Variedades 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Cloro gel Excell · aromas surtidos",
+    "precio": 2000,
     "imagen": "limpiador_multiuso_variedades_01.png",
-    "categoria": "Limpiadores"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 19,
+    "opciones": []
   },
   {
     "id": 29,
     "nombre": "Cloro Gel Impeke 01",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2000,
     "imagen": "cloro_gel_impeke_01.png",
-    "categoria": "Cloros y desinfectantes"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 19,
+    "opciones": []
   },
   {
     "id": 30,
     "nombre": "Cloro Gel Impeke 02",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2000,
     "imagen": "cloro_gel_impeke_02.png",
-    "categoria": "Cloros y desinfectantes"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 19,
+    "opciones": []
   },
   {
     "id": 31,
     "nombre": "Cloro Gel Impeke 03",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2000,
     "imagen": "cloro_gel_impeke_03.png",
-    "categoria": "Cloros y desinfectantes"
+    "categoria": "Cloros y desinfectantes",
+    "pagina": 19,
+    "opciones": []
   },
   {
     "id": 32,
-    "nombre": "Bolsa Basura Aileda 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Bolsas de basura Aileda",
+    "precio": 550,
     "imagen": "bolsa_basura_aileda_01.png",
-    "categoria": "Bolsas"
+    "categoria": "Bolsas",
+    "pagina": 20,
+    "opciones": [
+      {
+        "nombre": "70 × 90 cm · 11 un.",
+        "precio": 1100
+      },
+      {
+        "nombre": "80 × 120 cm · 11 un.",
+        "precio": 2000
+      },
+      {
+        "nombre": "90 × 130 cm · 11 un.",
+        "precio": 1750
+      }
+    ],
+    "unidad": "50 × 70 cm · 11 un."
   },
   {
     "id": 33,
-    "nombre": "Pastillas Lavavajillas 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pastillas para estanque · modelo 1",
+    "precio": 2000,
     "imagen": "pastillas_lavavajillas_01.png",
-    "categoria": "Lavavajillas"
+    "categoria": "Baño",
+    "pagina": 21,
+    "opciones": []
   },
   {
     "id": 34,
-    "nombre": "Pastillas Lavavajillas 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pastillas para estanque · modelo 2",
+    "precio": 2000,
     "imagen": "pastillas_lavavajillas_02.png",
-    "categoria": "Lavavajillas"
+    "categoria": "Baño",
+    "pagina": 21,
+    "opciones": []
   },
   {
     "id": 35,
-    "nombre": "Pastillas Lavavajillas Igenix 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pastillas para estanque Igenix",
+    "precio": 4000,
     "imagen": "pastillas_lavavajillas_igenix_01.png",
-    "categoria": "Lavavajillas"
+    "categoria": "Baño",
+    "pagina": 21,
+    "opciones": []
   },
   {
     "id": 36,
-    "nombre": "Pastillas Lavavajillas Excell 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pastillas para estanque Excell",
+    "precio": 3000,
     "imagen": "pastillas_lavavajillas_excell_01.png",
-    "categoria": "Lavavajillas"
+    "categoria": "Baño",
+    "pagina": 21,
+    "opciones": []
   },
   {
     "id": 37,
-    "nombre": "Limpiador Inodoro Pato 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pastilla Pato Purific · modelo 1",
+    "precio": 1500,
     "imagen": "limpiador_inodoro_pato_01.png",
-    "categoria": "Limpiadores"
+    "categoria": "Baño",
+    "pagina": 21,
+    "opciones": []
   },
   {
     "id": 38,
-    "nombre": "Limpiador Inodoro Pato 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pastilla Pato Purific · modelo 2",
+    "precio": 1500,
     "imagen": "limpiador_inodoro_pato_02.png",
-    "categoria": "Limpiadores"
+    "categoria": "Baño",
+    "pagina": 21,
+    "opciones": []
   },
   {
     "id": 39,
-    "nombre": "Limpiador Inodoro Pato 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pastilla Pato Purific · modelo 3",
+    "precio": 1500,
     "imagen": "limpiador_inodoro_pato_03.png",
-    "categoria": "Limpiadores"
+    "categoria": "Baño",
+    "pagina": 21,
+    "opciones": []
   },
   {
     "id": 40,
-    "nombre": "Toalla Humeda Don Ahorrito 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Trapero húmedo Don Ahorrito · modelo 1",
+    "precio": 2000,
     "imagen": "toalla_humeda_don_ahorrito_01.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Paños y traperos",
+    "pagina": 22,
+    "opciones": []
   },
   {
     "id": 41,
-    "nombre": "Toalla Humeda Don Ahorrito 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Trapero húmedo Don Ahorrito · modelo 2",
+    "precio": 2000,
     "imagen": "toalla_humeda_don_ahorrito_02.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Paños y traperos",
+    "pagina": 22,
+    "opciones": []
   },
   {
     "id": 42,
-    "nombre": "Toalla Humeda Don Ahorrito 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Trapero húmedo Don Ahorrito · modelo 3",
+    "precio": 2000,
     "imagen": "toalla_humeda_don_ahorrito_03.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Paños y traperos",
+    "pagina": 22,
+    "opciones": []
   },
   {
     "id": 43,
-    "nombre": "Toalla Desinfectante Virutex 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Paño húmedo Virutex · modelo 1",
+    "precio": 3000,
     "imagen": "toalla_desinfectante_virutex_01.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Paños y traperos",
+    "pagina": 22,
+    "opciones": []
   },
   {
     "id": 44,
-    "nombre": "Toalla Desinfectante Virutex 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Paño húmedo Virutex · modelo 2",
+    "precio": 3000,
     "imagen": "toalla_desinfectante_virutex_02.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Paños y traperos",
+    "pagina": 22,
+    "opciones": []
   },
   {
     "id": 45,
     "nombre": "Toalla Limpieza Virutex 01",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3500,
     "imagen": "toalla_limpieza_virutex_01.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Paños y traperos",
+    "pagina": 22,
+    "opciones": []
   },
   {
     "id": 46,
-    "nombre": "Trapero Humedo Excell 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Trapero húmedo Excell 01",
+    "precio": 2550,
     "imagen": "trapero_humedo_excell_01.png",
-    "categoria": "Traperos"
+    "categoria": "Paños y traperos",
+    "pagina": 22,
+    "opciones": []
   },
   {
     "id": 47,
-    "nombre": "Trapero Humedo Excell 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Trapero húmedo Excell 02",
+    "precio": 2550,
     "imagen": "trapero_humedo_excell_02.png",
-    "categoria": "Traperos"
+    "categoria": "Paños y traperos",
+    "pagina": 22,
+    "opciones": []
   },
   {
     "id": 48,
-    "nombre": "Trapero Humedo Aileda 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Trapero húmedo Aileda 01",
+    "precio": 2550,
     "imagen": "trapero_humedo_aileda_01.png",
-    "categoria": "Traperos"
+    "categoria": "Paños y traperos",
+    "pagina": 22,
+    "opciones": []
   },
   {
     "id": 49,
-    "nombre": "Trapero Humedo Aileda 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Trapero húmedo Aileda 02",
+    "precio": 2550,
     "imagen": "trapero_humedo_aileda_02.png",
-    "categoria": "Traperos"
+    "categoria": "Paños y traperos",
+    "pagina": 22,
+    "opciones": []
   },
   {
     "id": 50,
-    "nombre": "Trapero Humedo Aileda 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Trapero húmedo Aileda 03",
+    "precio": 2550,
     "imagen": "trapero_humedo_aileda_03.png",
-    "categoria": "Traperos"
+    "categoria": "Paños y traperos",
+    "pagina": 22,
+    "opciones": []
   },
   {
     "id": 51,
-    "nombre": "Jabon Liquido Le Sancy 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón líquido Le Sancy almendras",
+    "precio": 2000,
     "imagen": "jabon_liquido_le_sancy_01.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 23,
+    "opciones": []
   },
   {
     "id": 52,
-    "nombre": "Jabon Liquido Le Sancy 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón líquido Le Sancy pepino y aloe",
+    "precio": 2000,
     "imagen": "jabon_liquido_le_sancy_02.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 23,
+    "opciones": []
   },
   {
     "id": 53,
-    "nombre": "Jabon Liquido Le Sancy 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón líquido Le Sancy original",
+    "precio": 2000,
     "imagen": "jabon_liquido_le_sancy_03.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 23,
+    "opciones": []
   },
   {
     "id": 54,
-    "nombre": "Jabon Liquido Aileda 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón espuma Aileda coco",
+    "precio": 2000,
     "imagen": "jabon_liquido_aileda_01.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 23,
+    "opciones": []
   },
   {
     "id": 55,
-    "nombre": "Jabon Liquido Aileda 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Repuesto jabón espuma Aileda coco",
+    "precio": 1000,
     "imagen": "jabon_liquido_aileda_02.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 23,
+    "opciones": []
   },
   {
     "id": 56,
-    "nombre": "Jabon Liquido Aileda 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Repuesto jabón espuma Aileda frutilla",
+    "precio": 1000,
     "imagen": "jabon_liquido_aileda_03.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 23,
+    "opciones": []
   },
   {
     "id": 57,
-    "nombre": "Jabon Liquido Aileda 04",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Repuesto jabón espuma Aileda manzana",
+    "precio": 1000,
     "imagen": "jabon_liquido_aileda_04.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 23,
+    "opciones": []
   },
   {
     "id": 58,
-    "nombre": "Jabon Liquido Aileda 05",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón espuma Aileda manzana",
+    "precio": 2000,
     "imagen": "jabon_liquido_aileda_05.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 23,
+    "opciones": []
   },
   {
     "id": 59,
-    "nombre": "Jabon Liquido Aileda 06",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón espuma Aileda frutilla",
+    "precio": 2000,
     "imagen": "jabon_liquido_aileda_06.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 23,
+    "opciones": []
   },
   {
     "id": 60,
-    "nombre": "Jabon Liquido Aileda 07",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón espuma Aileda cítricos",
+    "precio": 2000,
     "imagen": "jabon_liquido_aileda_07.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 23,
+    "opciones": []
   },
   {
     "id": 61,
-    "nombre": "Jabon Liquido Aileda 08",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Repuesto jabón espuma Aileda cítricos",
+    "precio": 1000,
     "imagen": "jabon_liquido_aileda_08.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 23,
+    "opciones": []
   },
   {
     "id": 62,
-    "nombre": "Jabon Liquido Repuesto 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón líquido repuesto · modelo 1",
+    "precio": 1550,
     "imagen": "jabon_liquido_repuesto_01.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 24,
+    "opciones": []
   },
   {
     "id": 63,
-    "nombre": "Jabon Liquido Repuesto 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón líquido repuesto · modelo 2",
+    "precio": 1550,
     "imagen": "jabon_liquido_repuesto_02.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 24,
+    "opciones": []
   },
   {
     "id": 64,
-    "nombre": "Jabon Liquido Repuesto 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón líquido repuesto · modelo 3",
+    "precio": 1550,
     "imagen": "jabon_liquido_repuesto_03.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 24,
+    "opciones": []
   },
   {
     "id": 65,
-    "nombre": "Jabon Liquido Variedades 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón Simonds repuesto · modelo 1",
+    "precio": 2000,
     "imagen": "jabon_liquido_variedades_01.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 24,
+    "opciones": []
   },
   {
     "id": 66,
-    "nombre": "Jabon Liquido Sin Identificar 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón Simonds repuesto · modelo 2",
+    "precio": 2000,
     "imagen": "jabon_liquido_sin_identificar_01.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 24,
+    "opciones": []
   },
   {
     "id": 67,
-    "nombre": "Jabon Liquido Sin Identificar 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón Simonds glicerina 1,5 L · modelo 1",
+    "precio": 2700,
     "imagen": "jabon_liquido_sin_identificar_02.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 24,
+    "opciones": []
   },
   {
     "id": 68,
-    "nombre": "Jabon Liquido Sin Identificar 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón Simonds glicerina 1,5 L · modelo 2",
+    "precio": 2700,
     "imagen": "jabon_liquido_sin_identificar_03.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 24,
+    "opciones": []
   },
   {
     "id": 69,
-    "nombre": "Jabon Liquido Sin Identificar 04",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón Simonds glicerina 1,5 L · modelo 3",
+    "precio": 2700,
     "imagen": "jabon_liquido_sin_identificar_04.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 24,
+    "opciones": []
   },
   {
     "id": 70,
-    "nombre": "Jabon Liquido Variedades 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón Bellekiss · variedades",
+    "precio": 2800,
     "imagen": "jabon_liquido_variedades_02.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 25,
+    "opciones": []
   },
   {
     "id": 71,
-    "nombre": "Jabon Liquido Variedades 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón líquido · variedades",
+    "precio": 1500,
     "imagen": "jabon_liquido_variedades_03.png",
-    "categoria": "Jabones"
+    "categoria": "Jabones",
+    "pagina": 25,
+    "opciones": []
   },
   {
     "id": 72,
-    "nombre": "Limpiador Aromatico Variedad 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón líquido Relax / Energy · modelo 1",
+    "precio": 1500,
     "imagen": "limpiador_aromatico_variedad_01.png",
-    "categoria": "Limpiadores"
+    "categoria": "Jabones",
+    "pagina": 25,
+    "opciones": []
   },
   {
     "id": 73,
-    "nombre": "Limpiador Aromatico Variedad 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Jabón líquido Relax / Energy · modelo 2",
+    "precio": 1500,
     "imagen": "limpiador_aromatico_variedad_02.png",
-    "categoria": "Limpiadores"
+    "categoria": "Jabones",
+    "pagina": 25,
+    "opciones": []
   },
   {
     "id": 74,
     "nombre": "Toallas Higienicas Nosotras 01",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1300,
     "imagen": "toallas_higienicas_nosotras_01.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 26,
+    "opciones": []
   },
   {
     "id": 75,
     "nombre": "Toallas Higienicas Nosotras 02",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1300,
     "imagen": "toallas_higienicas_nosotras_02.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 26,
+    "opciones": []
   },
   {
     "id": 76,
     "nombre": "Toallas Higienicas Nosotras 03",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1300,
     "imagen": "toallas_higienicas_nosotras_03.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 26,
+    "opciones": []
   },
   {
     "id": 77,
     "nombre": "Toallas Higienicas Nosotras 04",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1500,
     "imagen": "toallas_higienicas_nosotras_04.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 26,
+    "opciones": []
   },
   {
     "id": 78,
     "nombre": "Toallas Higienicas Nosotras 05",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1500,
     "imagen": "toallas_higienicas_nosotras_05.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 26,
+    "opciones": []
   },
   {
     "id": 79,
     "nombre": "Toallas Higienicas Nosotras 06",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1900,
     "imagen": "toallas_higienicas_nosotras_06.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 26,
+    "opciones": []
   },
   {
     "id": 80,
     "nombre": "Protectores Diarios Nosotras 01",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1100,
     "imagen": "protectores_diarios_nosotras_01.png",
-    "categoria": "Higiene personal"
+    "categoria": "Higiene femenina",
+    "pagina": 26,
+    "opciones": []
   },
   {
     "id": 81,
     "nombre": "Protectores Diarios Nosotras 02",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3000,
     "imagen": "protectores_diarios_nosotras_02.png",
-    "categoria": "Higiene personal"
+    "categoria": "Higiene femenina",
+    "pagina": 26,
+    "opciones": []
   },
   {
     "id": 82,
     "nombre": "Toallas Higienicas Ladysoft 01",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1900,
     "imagen": "toallas_higienicas_ladysoft_01.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 27,
+    "opciones": []
   },
   {
     "id": 83,
     "nombre": "Toallas Higienicas Ladysoft 02",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1500,
     "imagen": "toallas_higienicas_ladysoft_02.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 27,
+    "opciones": []
   },
   {
     "id": 84,
     "nombre": "Toallas Higienicas Ladysoft 03",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1300,
     "imagen": "toallas_higienicas_ladysoft_03.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 27,
+    "opciones": []
   },
   {
     "id": 85,
     "nombre": "Toallas Higienicas Ladysoft 04",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1500,
     "imagen": "toallas_higienicas_ladysoft_04.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 27,
+    "opciones": []
   },
   {
     "id": 86,
     "nombre": "Toallas Higienicas Ladysoft 05",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1700,
     "imagen": "toallas_higienicas_ladysoft_05.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 27,
+    "opciones": []
   },
   {
     "id": 87,
     "nombre": "Toallas Higienicas Ladysoft 06",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1500,
     "imagen": "toallas_higienicas_ladysoft_06.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 27,
+    "opciones": []
   },
   {
     "id": 88,
     "nombre": "Toallas Higienicas Ladysoft 07",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2000,
     "imagen": "toallas_higienicas_ladysoft_07.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 27,
+    "opciones": []
   },
   {
     "id": 89,
     "nombre": "Toallas Higienicas Ladysoft 08",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2000,
     "imagen": "toallas_higienicas_ladysoft_08.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 27,
+    "opciones": []
   },
   {
     "id": 90,
     "nombre": "Toallas Higienicas Ladysoft 09",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1500,
     "imagen": "toallas_higienicas_ladysoft_09.png",
-    "categoria": "Toallas y paños"
+    "categoria": "Higiene femenina",
+    "pagina": 27,
+    "opciones": []
   },
   {
     "id": 91,
-    "nombre": "Tazas Promocionales 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón cuadrado 525 ml",
+    "precio": 8500,
     "imagen": "tazas_promocionales_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 29,
+    "opciones": []
   },
   {
     "id": 92,
-    "nombre": "Vasos Termicos Promocionales 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella Mango",
+    "precio": 8300,
     "imagen": "vasos_termicos_promocionales_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 29,
+    "opciones": []
   },
   {
     "id": 93,
-    "nombre": "Tapas Para Termo 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Hermético 500 ml",
+    "precio": 4990,
     "imagen": "tapas_para_termo_01.png",
-    "categoria": "Otros productos"
+    "categoria": "Fanáticos",
+    "pagina": 29,
+    "opciones": []
   },
   {
     "id": 94,
-    "nombre": "Bombillas Reutilizables 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug 30 oz Vacuum edición especial",
+    "precio": 12690,
     "imagen": "bombillas_reutilizables_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 30,
+    "opciones": []
   },
   {
     "id": 95,
-    "nombre": "Vasos Termicos 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug Sintra edición especial",
+    "precio": 10690,
     "imagen": "vasos_termicos_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 30,
+    "opciones": []
   },
   {
     "id": 96,
-    "nombre": "Vaso Termico Promocional 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Vaso Tumbler 700 ml · modelo 1",
+    "precio": 14990,
     "imagen": "vaso_termico_promocional_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 30,
+    "opciones": []
   },
   {
     "id": 97,
-    "nombre": "Vaso Alargado Promocional 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Vaso Tumbler 700 ml · modelo 2",
+    "precio": 14990,
     "imagen": "vaso_alargado_promocional_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 30,
+    "opciones": []
   },
   {
     "id": 98,
-    "nombre": "Vaso Alargado Promocional 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Vaso 790 ml",
+    "precio": 6990,
     "imagen": "vaso_alargado_promocional_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 31,
+    "opciones": []
   },
   {
     "id": 99,
-    "nombre": "Vasos De Vidrio 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set dos vasos centenario Colo Colo",
+    "precio": 6000,
     "imagen": "vasos_de_vidrio_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 31,
+    "opciones": []
   },
   {
     "id": 100,
-    "nombre": "Tazas Apilables 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set 4 tazones 400 ml · modelo 1",
+    "precio": 17990,
     "imagen": "tazas_apilables_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 32,
+    "opciones": []
   },
   {
     "id": 101,
-    "nombre": "Tazas Apilables 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set 4 tazones 400 ml · modelo 2",
+    "precio": 17990,
     "imagen": "tazas_apilables_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 32,
+    "opciones": []
   },
   {
     "id": 102,
-    "nombre": "Vaso Termico 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug metálico",
+    "precio": 9000,
     "imagen": "vaso_termico_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 32,
+    "opciones": []
   },
   {
     "id": 103,
-    "nombre": "Bolso Promocional 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set 2 tazones · modelo 1",
+    "precio": 6990,
     "imagen": "bolso_promocional_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 33,
+    "opciones": []
   },
   {
     "id": 104,
-    "nombre": "Set Promocional 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set 2 tazones · modelo 2",
+    "precio": 6990,
     "imagen": "set_promocional_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 33,
+    "opciones": []
   },
   {
     "id": 105,
-    "nombre": "Vajilla Promocional 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set desayuno melamina · modelo 1",
+    "precio": 6000,
     "imagen": "vajilla_promocional_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 33,
+    "opciones": []
   },
   {
     "id": 106,
-    "nombre": "Vajilla Promocional 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set desayuno melamina · modelo 2",
+    "precio": 6000,
     "imagen": "vajilla_promocional_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 33,
+    "opciones": []
   },
   {
     "id": 107,
-    "nombre": "Vajilla Promocional 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set desayuno · modelo 1",
+    "precio": 8000,
     "imagen": "vajilla_promocional_03.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 33,
+    "opciones": []
   },
   {
     "id": 108,
-    "nombre": "Vajilla Promocional 04",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set desayuno · modelo 2",
+    "precio": 8000,
     "imagen": "vajilla_promocional_04.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 33,
+    "opciones": []
   },
   {
     "id": 109,
-    "nombre": "Cubiertos Infantiles 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set cubiertos · modelo 1",
+    "precio": 4590,
     "imagen": "cubiertos_infantiles_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 33,
+    "opciones": []
   },
   {
     "id": 110,
-    "nombre": "Cubiertos Infantiles 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set cubiertos · modelo 2",
+    "precio": 4590,
     "imagen": "cubiertos_infantiles_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 33,
+    "opciones": []
   },
   {
     "id": 111,
-    "nombre": "Tazas Promocionales 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Schopero Frozen 600 ml",
+    "precio": 7000,
     "imagen": "tazas_promocionales_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 34,
+    "opciones": []
   },
   {
     "id": 112,
-    "nombre": "Taza Termica 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Schopero cerámica 650 ml · modelo 1",
+    "precio": 7990,
     "imagen": "taza_termica_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 34,
+    "opciones": []
   },
   {
     "id": 113,
-    "nombre": "Jarro Termico 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Schopero cerámica 650 ml · modelo 2",
+    "precio": 7990,
     "imagen": "jarro_termico_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 34,
+    "opciones": []
   },
   {
     "id": 114,
-    "nombre": "Vasos De Cerveza 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set 4 vasos Collection · modelo 1",
+    "precio": 20000,
     "imagen": "vasos_de_cerveza_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 34,
+    "opciones": []
   },
   {
     "id": 115,
-    "nombre": "Vasos De Cerveza 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set 4 vasos Collection · modelo 2",
+    "precio": 20000,
     "imagen": "vasos_de_cerveza_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Fanáticos",
+    "pagina": 34,
+    "opciones": []
   },
   {
     "id": 116,
-    "nombre": "Botellas Infantiles 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella Vacuum licencias 350 ml",
+    "precio": 9500,
     "imagen": "botellas_infantiles_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 35,
+    "opciones": []
   },
   {
     "id": 117,
-    "nombre": "Botellas Infantiles 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella Vacuum licencias 500 ml",
+    "precio": 11500,
     "imagen": "botellas_infantiles_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 35,
+    "opciones": []
   },
   {
     "id": 118,
-    "nombre": "Botellas Infantiles 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug botón",
+    "precio": 8500,
     "imagen": "botellas_infantiles_03.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 35,
+    "opciones": []
   },
   {
     "id": 119,
-    "nombre": "Botellas Infantiles 04",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug botón New",
+    "precio": 8500,
     "imagen": "botellas_infantiles_04.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 35,
+    "opciones": []
   },
   {
     "id": 120,
-    "nombre": "Vasos Termicos 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella térmica Mango 850 ml",
+    "precio": 13500,
     "imagen": "vasos_termicos_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 36,
+    "opciones": []
   },
   {
     "id": 121,
-    "nombre": "Botellas Termicas 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella Vacuum licencias 750 ml",
+    "precio": 13500,
     "imagen": "botellas_termicas_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 36,
+    "opciones": []
   },
   {
     "id": 122,
-    "nombre": "Taza Infantil 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug 20 oz Vacuum · modelo 1",
+    "precio": 15000,
     "imagen": "taza_infantil_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 36,
+    "opciones": []
   },
   {
     "id": 123,
-    "nombre": "Taza Infantil 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug 20 oz Vacuum · modelo 2",
+    "precio": 15000,
     "imagen": "taza_infantil_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 36,
+    "opciones": []
   },
   {
     "id": 124,
-    "nombre": "Vaso Infantil Con Tapa 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug 20 oz Vacuum · modelo 3",
+    "precio": 15000,
     "imagen": "vaso_infantil_con_tapa_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 36,
+    "opciones": []
   },
   {
     "id": 125,
-    "nombre": "Vaso Infantil Con Tapa 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug 20 oz Vacuum · modelo 4",
+    "precio": 15000,
     "imagen": "vaso_infantil_con_tapa_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 36,
+    "opciones": []
   },
   {
     "id": 126,
-    "nombre": "Taza Infantil 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug 20 oz Vacuum · modelo 5",
+    "precio": 15000,
     "imagen": "taza_infantil_03.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 36,
+    "opciones": []
   },
   {
     "id": 127,
-    "nombre": "Vasos Infantiles 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug Vacuum 20 oz",
+    "precio": 15000,
     "imagen": "vasos_infantiles_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 37,
+    "opciones": []
   },
   {
     "id": 128,
-    "nombre": "Vasos Infantiles 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug Vent",
+    "precio": 7000,
     "imagen": "vasos_infantiles_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 37,
+    "opciones": []
   },
   {
     "id": 129,
-    "nombre": "Tazas Infantiles 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón térmico 450 ml",
+    "precio": 7000,
     "imagen": "tazas_infantiles_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 37,
+    "opciones": []
   },
   {
     "id": 130,
-    "nombre": "Vasos Infantiles 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Vaso doble pared 500 ml",
+    "precio": 6000,
     "imagen": "vasos_infantiles_03.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 37,
+    "opciones": []
   },
   {
     "id": 131,
-    "nombre": "Contenedores Pequenos 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Porta snack",
+    "precio": 3500,
     "imagen": "contenedores_pequenos_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 38,
+    "opciones": []
   },
   {
     "id": 132,
-    "nombre": "Accesorios Infantiles 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set 3 bombillas · modelo 1",
+    "precio": 5500,
     "imagen": "accesorios_infantiles_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 38,
+    "opciones": []
   },
   {
     "id": 133,
-    "nombre": "Accesorios Infantiles 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Set 3 bombillas · modelo 2",
+    "precio": 5500,
     "imagen": "accesorios_infantiles_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 38,
+    "opciones": []
   },
   {
     "id": 134,
-    "nombre": "Botellas Deportivas 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Bombillas reutilizables Kido",
+    "precio": 3500,
     "imagen": "botellas_deportivas_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 38,
+    "opciones": []
   },
   {
     "id": 135,
-    "nombre": "Contenedores Plasticos 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Porta snack Keep Kido",
+    "precio": 3000,
     "imagen": "contenedores_plasticos_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 38,
+    "opciones": []
   },
   {
     "id": 136,
-    "nombre": "Botellas Infantiles 05",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella básica",
+    "precio": 3300,
     "imagen": "botellas_infantiles_05.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 39,
+    "opciones": []
   },
   {
     "id": 137,
-    "nombre": "Botellas Infantiles 06",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella cuadrada",
+    "precio": 5000,
     "imagen": "botellas_infantiles_06.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 39,
+    "opciones": []
   },
   {
     "id": 138,
-    "nombre": "Botellas Infantiles 07",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella doble lid",
+    "precio": 5500,
     "imagen": "botellas_infantiles_07.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 39,
+    "opciones": []
   },
   {
     "id": 139,
-    "nombre": "Botellas Contenedoras 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella Kids líneas Kido",
+    "precio": 4000,
     "imagen": "botellas_contenedoras_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 39,
+    "opciones": []
   },
   {
     "id": 140,
-    "nombre": "Botellas Deportivas 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella metálica 335 ml Keep Kido",
+    "precio": 6000,
     "imagen": "botellas_deportivas_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 39,
+    "opciones": []
   },
   {
     "id": 141,
-    "nombre": "Vaso Infantil Con Tapa 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella 550 ml Spiderman",
+    "precio": 6000,
     "imagen": "vaso_infantil_con_tapa_03.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 40,
+    "opciones": []
   },
   {
     "id": 142,
-    "nombre": "Botella Infantil 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella metálica Spiderman",
+    "precio": 7000,
     "imagen": "botella_infantil_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 40,
+    "opciones": []
   },
   {
     "id": 143,
-    "nombre": "Botella Infantil 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella Switch 650 ml",
+    "precio": 7000,
     "imagen": "botella_infantil_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 40,
+    "opciones": []
   },
   {
     "id": 144,
-    "nombre": "Botella Infantil 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Botella Switch",
+    "precio": 5000,
     "imagen": "botella_infantil_03.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Botellas y termos",
+    "pagina": 40,
+    "opciones": []
   },
   {
     "id": 145,
-    "nombre": "Taza Infantil 04",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Taza PP Spiderman",
+    "precio": 5000,
     "imagen": "taza_infantil_04.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 40,
+    "opciones": []
   },
   {
     "id": 146,
-    "nombre": "Taza Infantil 05",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón 400 Spiderman",
+    "precio": 6000,
     "imagen": "taza_infantil_05.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 40,
+    "opciones": []
   },
   {
     "id": 147,
-    "nombre": "Taza Infantil 06",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón pirámide 400 ml Spiderman",
+    "precio": 7000,
     "imagen": "taza_infantil_06.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 40,
+    "opciones": []
   },
   {
     "id": 148,
-    "nombre": "Taza Infantil 07",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón Retro Venti 550 ml Spiderman",
+    "precio": 7990,
     "imagen": "taza_infantil_07.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 40,
+    "opciones": []
   },
   {
     "id": 149,
-    "nombre": "Recipientes Para Colacion 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Hermético 500 ml Kido Animals",
+    "precio": 3000,
     "imagen": "recipientes_para_colacion_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 41,
+    "opciones": []
   },
   {
     "id": 150,
-    "nombre": "Recipientes Para Colacion 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Sanguchera Kido",
+    "precio": 2500,
     "imagen": "recipientes_para_colacion_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 41,
+    "opciones": []
   },
   {
     "id": 151,
-    "nombre": "Recipientes Para Colacion 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Lonchera Kido",
+    "precio": 6500,
     "imagen": "recipientes_para_colacion_03.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 41,
+    "opciones": []
   },
   {
     "id": 152,
-    "nombre": "Contenedores Plasticos 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Hermético PP rectangular 1100 ml Keep",
+    "precio": 4000,
     "imagen": "contenedores_plasticos_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 41,
+    "opciones": []
   },
   {
     "id": 153,
-    "nombre": "Contenedores Plasticos 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Hermético PP rectangular 900 ml",
+    "precio": 3400,
     "imagen": "contenedores_plasticos_03.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 41,
+    "opciones": []
   },
   {
     "id": 154,
-    "nombre": "Contenedores Plasticos 04",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Hermético PP rectangular 400 ml",
+    "precio": 2700,
     "imagen": "contenedores_plasticos_04.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 41,
+    "opciones": []
   },
   {
     "id": 155,
-    "nombre": "Contenedores Plasticos 05",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Hermético cuadrado Keep Value 500 ml",
+    "precio": 3150,
     "imagen": "contenedores_plasticos_05.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 42,
+    "opciones": []
   },
   {
     "id": 156,
-    "nombre": "Contenedores Plasticos 06",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Hermético rectangular Keep Value 400 ml",
+    "precio": 2950,
     "imagen": "contenedores_plasticos_06.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 42,
+    "opciones": []
   },
   {
     "id": 157,
-    "nombre": "Contenedores Plasticos 07",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Hermético cuadrado Keep Value 310 ml",
+    "precio": 2500,
     "imagen": "contenedores_plasticos_07.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 42,
+    "opciones": []
   },
   {
     "id": 158,
-    "nombre": "Contenedores Plasticos 08",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Hermético rectangular 1520 ml",
+    "precio": 5900,
     "imagen": "contenedores_plasticos_08.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 42,
+    "opciones": []
   },
   {
     "id": 159,
-    "nombre": "Contenedores Plasticos 09",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Hermético metálico 650 ml Keep",
+    "precio": 5800,
     "imagen": "contenedores_plasticos_09.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 42,
+    "opciones": []
   },
   {
     "id": 160,
-    "nombre": "Contenedores Plasticos 10",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Hermético metálico 1300 ml Keep",
+    "precio": 7150,
     "imagen": "contenedores_plasticos_10.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Colación",
+    "pagina": 42,
+    "opciones": []
   },
   {
     "id": 161,
-    "nombre": "Tazas Colores 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón hexagonal 500 ml",
+    "precio": 4500,
     "imagen": "tazas_colores_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 43,
+    "opciones": []
   },
   {
     "id": 162,
-    "nombre": "Tazas Promocionales 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón 12 oz",
+    "precio": 4000,
     "imagen": "tazas_promocionales_03.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 43,
+    "opciones": []
   },
   {
     "id": 163,
-    "nombre": "Tazas Decorativas 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón caja 350 ml",
+    "precio": 5000,
     "imagen": "tazas_decorativas_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 43,
+    "opciones": []
   },
   {
     "id": 164,
-    "nombre": "Tazas Decorativas 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón caja 400 ml",
+    "precio": 6000,
     "imagen": "tazas_decorativas_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 43,
+    "opciones": []
   },
   {
     "id": 165,
-    "nombre": "Tazas Infantiles 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón Macchiato 380 ml",
+    "precio": 5000,
     "imagen": "tazas_infantiles_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 43,
+    "opciones": []
   },
   {
     "id": 166,
-    "nombre": "Taza Infantil 08",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón 380 ml Jessie",
+    "precio": 5000,
     "imagen": "taza_infantil_08.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 44,
+    "opciones": []
   },
   {
     "id": 167,
-    "nombre": "Tazas Colores 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón Retro Venti 550 ml",
+    "precio": 7000,
     "imagen": "tazas_colores_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 44,
+    "opciones": []
   },
   {
     "id": 168,
-    "nombre": "Taza Decorativa 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón pirámide 400 ml · modelo 1",
+    "precio": 5990,
     "imagen": "taza_decorativa_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 44,
+    "opciones": []
   },
   {
     "id": 169,
-    "nombre": "Taza Infantil 09",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón pirámide 400 ml · modelo 2",
+    "precio": 5990,
     "imagen": "taza_infantil_09.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 44,
+    "opciones": []
   },
   {
     "id": 170,
-    "nombre": "Taza Infantil 10",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón Lungo",
+    "precio": 4500,
     "imagen": "taza_infantil_10.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 44,
+    "opciones": []
   },
   {
     "id": 171,
-    "nombre": "Taza Infantil 11",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón curvo 400 ml · modelo 1",
+    "precio": 5000,
     "imagen": "taza_infantil_11.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 44,
+    "opciones": []
   },
   {
     "id": 172,
-    "nombre": "Tazas Decorativas 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Tazón curvo 400 ml · modelo 2",
+    "precio": 5000,
     "imagen": "tazas_decorativas_03.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 44,
+    "opciones": []
   },
   {
     "id": 173,
-    "nombre": "Vasos Con Tapa Y Bombilla 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Vaso Tumbler Bright 700 ml",
+    "precio": 8000,
     "imagen": "vasos_con_tapa_y_bombilla_01.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 45,
+    "opciones": []
   },
   {
     "id": 174,
-    "nombre": "Vasos Con Tapa Y Bombilla 02",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Vaso Tumbler Venti bombilla Keep",
+    "precio": 8000,
     "imagen": "vasos_con_tapa_y_bombilla_02.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 45,
+    "opciones": []
   },
   {
     "id": 175,
-    "nombre": "Vasos Con Tapa Y Bombilla 03",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Vaso Tumbler Square 700 ml Keep",
+    "precio": 8000,
     "imagen": "vasos_con_tapa_y_bombilla_03.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 45,
+    "opciones": []
   },
   {
     "id": 176,
-    "nombre": "Vasos Con Tapa Y Bombilla 04",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Mug 40 oz",
+    "precio": 14990,
     "imagen": "vasos_con_tapa_y_bombilla_04.png",
-    "categoria": "Hogar y accesorios"
+    "categoria": "Tazas y vasos",
+    "pagina": 45,
+    "opciones": []
   },
   {
     "id": 177,
-    "nombre": "Producto Sin Identificar 91 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Excell turquesa",
+    "precio": 2000,
     "imagen": "producto_sin_identificar_91_01.png",
-    "categoria": "Por identificar"
+    "categoria": "Limpiapisos",
+    "pagina": 15,
+    "opciones": []
   },
   {
     "id": 178,
-    "nombre": "Producto Sin Identificar 92 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Excell rosado",
+    "precio": 2000,
     "imagen": "producto_sin_identificar_92_01.png",
-    "categoria": "Por identificar"
+    "categoria": "Limpiapisos",
+    "pagina": 15,
+    "opciones": []
   },
   {
     "id": 179,
-    "nombre": "Producto Sin Identificar 93 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Excell lavanda",
+    "precio": 2000,
     "imagen": "producto_sin_identificar_93_01.png",
-    "categoria": "Por identificar"
+    "categoria": "Limpiapisos",
+    "pagina": 15,
+    "opciones": []
   },
   {
     "id": 180,
-    "nombre": "Producto Sin Identificar 94 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Excell rojo",
+    "precio": 2000,
     "imagen": "producto_sin_identificar_94_01.png",
-    "categoria": "Por identificar"
+    "categoria": "Limpiapisos",
+    "pagina": 15,
+    "opciones": []
   },
   {
     "id": 181,
-    "nombre": "Producto Sin Identificar 95 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Excell fucsia",
+    "precio": 2000,
     "imagen": "producto_sin_identificar_95_01.png",
-    "categoria": "Por identificar"
+    "categoria": "Limpiapisos",
+    "pagina": 15,
+    "opciones": []
   },
   {
     "id": 182,
-    "nombre": "Producto Sin Identificar 96 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Virutex naranja",
+    "precio": 1750,
     "imagen": "producto_sin_identificar_96_01.png",
-    "categoria": "Por identificar"
+    "categoria": "Limpiapisos",
+    "pagina": 15,
+    "opciones": []
   },
   {
     "id": 183,
-    "nombre": "Producto Sin Identificar 97 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Virutex rosado",
+    "precio": 1750,
     "imagen": "producto_sin_identificar_97_01.png",
-    "categoria": "Por identificar"
+    "categoria": "Limpiapisos",
+    "pagina": 15,
+    "opciones": []
   },
   {
     "id": 184,
-    "nombre": "Producto Sin Identificar 98 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Virutex morado",
+    "precio": 1750,
     "imagen": "producto_sin_identificar_98_01.png",
-    "categoria": "Por identificar"
+    "categoria": "Limpiapisos",
+    "pagina": 15,
+    "opciones": []
   },
   {
     "id": 185,
-    "nombre": "Producto Sin Identificar 99 01",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Virutex verde",
+    "precio": 1750,
     "imagen": "producto_sin_identificar_99_01.png",
-    "categoria": "Por identificar"
+    "categoria": "Limpiapisos",
+    "pagina": 15,
+    "opciones": []
   },
   {
     "id": 186,
-    "nombre": "Limpiador En Crema Alileda 750gr",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiador En Crema Aileda 750gr",
+    "precio": 2990,
     "imagen": "limpiador_en_crema_alileda_750gr.png",
-    "categoria": "Limpiadores"
+    "categoria": "Limpiadores",
+    "pagina": 14,
+    "opciones": []
   },
   {
     "id": 187,
     "nombre": "Limpiador En Crema Cif 500ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3000,
     "imagen": "limpiador_en_crema_cif_500ml.png",
-    "categoria": "Limpiadores"
+    "categoria": "Limpiadores",
+    "pagina": 14,
+    "opciones": []
   },
   {
     "id": 188,
     "nombre": "Limpiador En Crema Cif Limon 500ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3000,
     "imagen": "limpiador_en_crema_cif_limon_500ml.png",
-    "categoria": "Limpiadores"
+    "categoria": "Limpiadores",
+    "pagina": 14,
+    "opciones": []
   },
   {
     "id": 189,
     "nombre": "Limpiador En Crema Wyn 750gr",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2650,
     "imagen": "limpiador_en_crema_wyn_750gr.png",
-    "categoria": "Limpiadores"
+    "categoria": "Limpiadores",
+    "pagina": 14,
+    "opciones": []
   },
   {
     "id": 190,
-    "nombre": "Limpiapisos Excel Limon 900ml",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Limpiapisos Excell limón 900 ml",
+    "precio": 2000,
     "imagen": "limpiapisos_excel_limon_900ml.png",
-    "categoria": "Otros productos"
+    "categoria": "Limpiapisos",
+    "pagina": 15,
+    "opciones": []
   },
   {
     "id": 191,
     "nombre": "Lustramueble Aileda 250ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2650,
     "imagen": "lustramueble_aileda_250ml.png",
-    "categoria": "Otros productos"
+    "categoria": "Limpiadores",
+    "pagina": 14,
+    "opciones": []
   },
   {
     "id": 192,
     "nombre": "Lustramueble Biodegradable 250ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2300,
     "imagen": "lustramueble_biodegradable_250ml.png",
-    "categoria": "Otros productos"
+    "categoria": "Limpiadores",
+    "pagina": 14,
+    "opciones": []
   },
   {
     "id": 193,
     "nombre": "Lustramueble Excell 250ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2550,
     "imagen": "lustramueble_excell_250ml.png",
-    "categoria": "Otros productos"
+    "categoria": "Limpiadores",
+    "pagina": 14,
+    "opciones": []
   },
   {
     "id": 194,
     "nombre": "Lustramueble Lavanda Virginia 250ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2300,
     "imagen": "lustramueble_lavanda_virginia_250ml.png",
-    "categoria": "Otros productos"
+    "categoria": "Limpiadores",
+    "pagina": 14,
+    "opciones": []
   },
   {
     "id": 195,
     "nombre": "Lustramueble Vainilla Virginia 250ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2300,
     "imagen": "lustramueble_vainilla_virginia_250ml.png",
-    "categoria": "Otros productos"
+    "categoria": "Limpiadores",
+    "pagina": 14,
+    "opciones": []
   },
   {
     "id": 196,
-    "nombre": "Noble 22mt X6",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Papel higiénico Noble 22 m x6",
+    "precio": 1400,
     "imagen": "noble_22mt_x6.png",
-    "categoria": "Papeles"
+    "categoria": "Papeles",
+    "pagina": 4,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 5600
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 10800
+      }
+    ]
   },
   {
     "id": 197,
-    "nombre": "Noble 23mt X6",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Papel higiénico Noble 23 m x6",
+    "precio": 1590,
     "imagen": "noble_23mt_x6.png",
-    "categoria": "Papeles"
+    "categoria": "Papeles",
+    "pagina": 4,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 6360
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 12400
+      }
+    ]
   },
   {
     "id": 198,
     "nombre": "Nova X3",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1400,
     "imagen": "nova_x3.png",
-    "categoria": "Papeles"
+    "categoria": "Papeles",
+    "pagina": 5,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 5600
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 10000
+      }
+    ]
   },
   {
     "id": 199,
     "nombre": "Nova Xl X1",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3500,
     "imagen": "nova_xl_x1.png",
-    "categoria": "Papeles"
+    "categoria": "Papeles",
+    "pagina": 5,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 14000
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 24000
+      }
+    ]
   },
   {
     "id": 200,
-    "nombre": "Omo Liquido Quickwash Oudor 1 8lt",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Omo Liquido Quickwash Odour 1,8 L",
+    "precio": 10000,
     "imagen": "omo_liquido_quickwash_oudor_1_8lt.png",
-    "categoria": "Otros productos"
+    "categoria": "Detergentes",
+    "pagina": 6,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 25000
+      },
+      {
+        "nombre": "Pack x6",
+        "precio": 40000
+      }
+    ]
   },
   {
     "id": 201,
-    "nombre": "Omo Liquido Quickwash Speed 1 8lt",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Omo Liquido Quickwash Speed 1,8 L",
+    "precio": 10000,
     "imagen": "omo_liquido_quickwash_speed_1_8lt.png",
-    "categoria": "Otros productos"
+    "categoria": "Detergentes",
+    "pagina": 6,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 25000
+      },
+      {
+        "nombre": "Pack x6",
+        "precio": 40000
+      }
+    ]
   },
   {
     "id": 202,
     "nombre": "Omo Piel Sensible Para Diluir 500ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 6000,
     "imagen": "omo_piel_sensible_para_diluir_500ml.png",
-    "categoria": "Otros productos"
+    "categoria": "Detergentes",
+    "pagina": 6,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 15000
+      },
+      {
+        "nombre": "Pack x12",
+        "precio": 50000
+      }
+    ]
   },
   {
     "id": 203,
     "nombre": "Omo Ultra Concentrado Para Diluir 500ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 6000,
     "imagen": "omo_ultra_concentrado_para_diluir_500ml.png",
-    "categoria": "Otros productos"
+    "categoria": "Detergentes",
+    "pagina": 6,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 15000
+      },
+      {
+        "nombre": "Pack x12",
+        "precio": 50000
+      }
+    ]
   },
   {
     "id": 204,
     "nombre": "Omo Ultra Power 400ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1200,
     "imagen": "omo_ultra_power_400ml.png",
-    "categoria": "Otros productos"
+    "categoria": "Detergentes",
+    "pagina": 6,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 3600
+      },
+      {
+        "nombre": "Pack x12",
+        "precio": 12200
+      }
+    ]
   },
   {
     "id": 205,
     "nombre": "Ovella 50mt X4",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2200,
     "imagen": "ovella_50mt_x4.png",
-    "categoria": "Papeles"
+    "categoria": "Papeles",
+    "pagina": 5,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 8800
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 15500
+      }
+    ]
   },
   {
     "id": 206,
     "nombre": "Ovella Xl X1",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3000,
     "imagen": "ovella_xl_x1.png",
-    "categoria": "Papeles"
+    "categoria": "Papeles",
+    "pagina": 5,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 12000
+      },
+      {
+        "nombre": "Pack x6",
+        "precio": 17500
+      }
+    ]
   },
   {
     "id": 207,
     "nombre": "Papel Absorbente Abolengo X3",
-    "descripcion": "",
-    "precio": null,
+    "precio": 1200,
     "imagen": "papel_absorbente_abolengo_x3.png",
-    "categoria": "Papeles"
+    "categoria": "Papeles",
+    "pagina": 5,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 4800
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 9200
+      }
+    ]
   },
   {
     "id": 208,
     "nombre": "Papel Absorbente Abolengo Xl X1",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3200,
     "imagen": "papel_absorbente_abolengo_xl_x1.png",
-    "categoria": "Papeles"
+    "categoria": "Papeles",
+    "pagina": 5,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 12800
+      },
+      {
+        "nombre": "Pack x6",
+        "precio": 18200
+      }
+    ]
   },
   {
     "id": 209,
-    "nombre": "Papel Higienico Confort 22mt X4",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Papel higiénico Confort 22 m x4",
+    "precio": 1600,
     "imagen": "papel_higienico_confort_22mt_x4.png",
-    "categoria": "Papeles"
+    "categoria": "Papeles",
+    "pagina": 4,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 6400
+      },
+      {
+        "nombre": "Pack x6",
+        "precio": 9600
+      },
+      {
+        "nombre": "Pack x12",
+        "precio": 16600
+      }
+    ]
   },
   {
     "id": 210,
-    "nombre": "Papel Higienico Elite 50mt X4",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Papel higiénico Elite Ultra 50 m x4",
+    "precio": 2600,
     "imagen": "papel_higienico_elite_50mt_x4.png",
-    "categoria": "Papeles"
+    "categoria": "Papeles",
+    "pagina": 4,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 10400
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 20800
+      }
+    ]
   },
   {
     "id": 211,
-    "nombre": "Papel Higienico Favorita 50mt X4",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Papel higiénico Favorita 50mt X4",
+    "precio": 2700,
     "imagen": "papel_higienico_favorita_50mt_x4.png",
-    "categoria": "Papeles"
+    "categoria": "Papeles",
+    "pagina": 4,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 10800
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 18500
+      }
+    ]
   },
   {
     "id": 212,
-    "nombre": "Pa Ales Adulto Emumed G X20",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pañales Adulto Emumed G X20",
+    "precio": 9700,
     "imagen": "pa_ales_adulto_emumed_g_x20.png",
-    "categoria": "Pañales"
+    "categoria": "Pañales",
+    "pagina": 12,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 37000
+      }
+    ]
   },
   {
     "id": 213,
-    "nombre": "Pa Ales Adulto Emumed M X20",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pañales Adulto Emumed M X20",
+    "precio": 9700,
     "imagen": "pa_ales_adulto_emumed_m_x20.png",
-    "categoria": "Pañales"
+    "categoria": "Pañales",
+    "pagina": 12,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 37000
+      }
+    ]
   },
   {
     "id": 214,
-    "nombre": "Pa Ales Babysec Mediano X20",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pañales Babysec Mediano X20",
+    "precio": 3600,
     "imagen": "pa_ales_babysec_mediano_x20.png",
-    "categoria": "Pañales"
+    "categoria": "Pañales",
+    "pagina": 10,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 9300
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 26390
+      }
+    ]
   },
   {
     "id": 215,
-    "nombre": "Pa Ales Babysec Peque O X20",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pañales Babysec Pequeño X20",
+    "precio": 3600,
     "imagen": "pa_ales_babysec_peque_o_x20.png",
-    "categoria": "Pañales"
+    "categoria": "Pañales",
+    "pagina": 10,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 9300
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 26390
+      }
+    ]
   },
   {
     "id": 216,
-    "nombre": "Pa Ales Babysec X18 Grandes",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pañales Babysec X18 Grandes",
+    "precio": 3600,
     "imagen": "pa_ales_babysec_x18_grandes.png",
-    "categoria": "Pañales"
+    "categoria": "Pañales",
+    "pagina": 10,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 9300
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 26390
+      }
+    ]
   },
   {
     "id": 217,
-    "nombre": "Pa Ales Babysec Xg X14",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pañales Babysec Xg X14",
+    "precio": 3600,
     "imagen": "pa_ales_babysec_xg_x14.png",
-    "categoria": "Pañales"
+    "categoria": "Pañales",
+    "pagina": 10,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 9300
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 26390
+      }
+    ]
   },
   {
     "id": 218,
-    "nombre": "Pa Ales Babysec Xxg X14",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pañales Babysec Xxg X14",
+    "precio": 3600,
     "imagen": "pa_ales_babysec_xxg_x14.png",
-    "categoria": "Pañales"
+    "categoria": "Pañales",
+    "pagina": 10,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 9300
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 26390
+      }
+    ]
   },
   {
     "id": 219,
-    "nombre": "Pa Ales Babysec Xxxg X14",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pañales Babysec Xxxg X14",
+    "precio": 3600,
     "imagen": "pa_ales_babysec_xxxg_x14.png",
-    "categoria": "Pañales"
+    "categoria": "Pañales",
+    "pagina": 10,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 9300
+      },
+      {
+        "nombre": "Pack x8",
+        "precio": 26390
+      }
+    ]
   },
   {
     "id": 220,
-    "nombre": "Pa Ales Para Adulto Cotidian Incontinencia Fuerte G X20",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pañales Para Adulto Cotidian Incontinencia Fuerte G X20",
+    "precio": 11590,
     "imagen": "pa_ales_para_adulto_cotidian_incontinencia_fuerte_g_x20.png",
-    "categoria": "Pañales"
+    "categoria": "Pañales",
+    "pagina": 13,
+    "opciones": []
   },
   {
     "id": 221,
-    "nombre": "Pa Ales Para Adulto Cotidian Incontinencia Fuerte M X20",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Pañales Para Adulto Cotidian Incontinencia Fuerte M X20",
+    "precio": 11590,
     "imagen": "pa_ales_para_adulto_cotidian_incontinencia_fuerte_m_x20.png",
-    "categoria": "Pañales"
+    "categoria": "Pañales",
+    "pagina": 13,
+    "opciones": []
   },
   {
     "id": 222,
     "nombre": "Ropa Interior Desechable Cotidian G Y Xg X16",
-    "descripcion": "",
-    "precio": null,
+    "precio": 11990,
     "imagen": "ropa_interior_desechable_cotidian_g_y_xg_x16.png",
-    "categoria": "Higiene personal"
+    "categoria": "Pañales",
+    "pagina": 12,
+    "opciones": []
   },
   {
     "id": 223,
     "nombre": "Ropa Interior Desechable Cotidian Pm X16",
-    "descripcion": "",
-    "precio": null,
+    "precio": 11990,
     "imagen": "ropa_interior_desechable_cotidian_pm_x16.png",
-    "categoria": "Higiene personal"
+    "categoria": "Pañales",
+    "pagina": 12,
+    "opciones": []
   },
   {
     "id": 224,
     "nombre": "Ropa Interior Desechable Emumed G X18",
-    "descripcion": "",
-    "precio": null,
+    "precio": 11100,
     "imagen": "ropa_interior_desechable_emumed_g_x18.png",
-    "categoria": "Higiene personal"
+    "categoria": "Pañales",
+    "pagina": 12,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 42500
+      }
+    ]
   },
   {
     "id": 225,
     "nombre": "Ropa Interior Desechable Emumed M X18",
-    "descripcion": "",
-    "precio": null,
+    "precio": 11100,
     "imagen": "ropa_interior_desechable_emumed_m_x18.png",
-    "categoria": "Higiene personal"
+    "categoria": "Pañales",
+    "pagina": 12,
+    "opciones": [
+      {
+        "nombre": "Pack x4",
+        "precio": 42500
+      }
+    ]
   },
   {
     "id": 226,
     "nombre": "Ropa Interior Desechable Mujer G Y Xg X16",
-    "descripcion": "",
-    "precio": null,
+    "precio": 13000,
     "imagen": "ropa_interior_desechable_mujer_g_y_xg_x16.png",
-    "categoria": "Higiene personal"
+    "categoria": "Higiene personal",
+    "pagina": 13,
+    "opciones": []
   },
   {
     "id": 227,
-    "nombre": "Scott Amoras X6",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Papel higiénico Scott Aromas x6",
+    "precio": 1500,
     "imagen": "scott_amoras_x6.png",
-    "categoria": "Papeles"
+    "categoria": "Papeles",
+    "pagina": 4,
+    "opciones": [],
+    "revision": "PDF pág. 4: pack x4 $9.000 y x8 $13.500, revisar (superan el precio unitario multiplicado)."
   },
   {
     "id": 228,
     "nombre": "Suavizante Aileda Classic 1lt",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2100,
     "imagen": "suavizante_aileda_classic_1lt.png",
-    "categoria": "Suavizantes"
+    "categoria": "Suavizantes",
+    "pagina": 9,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 6100
+      }
+    ]
   },
   {
     "id": 229,
-    "nombre": "Suavizante Aloe Vera 1lt",
-    "descripcion": "",
-    "precio": null,
+    "nombre": "Suavizante Soft Aloe Vera 1 L",
+    "precio": 4990,
     "imagen": "suavizante_aloe_vera_1lt.png",
-    "categoria": "Suavizantes"
+    "categoria": "Suavizantes",
+    "pagina": 9,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 12000
+      }
+    ]
   },
   {
     "id": 230,
     "nombre": "Suavizante Comfort Energia Floral 500ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3000,
     "imagen": "suavizante_comfort_energia_floral_500ml.png",
-    "categoria": "Suavizantes"
+    "categoria": "Suavizantes",
+    "pagina": 8,
+    "opciones": []
   },
   {
     "id": 231,
     "nombre": "Suavizante Comfort Frescor Intenso 1lt",
-    "descripcion": "",
-    "precio": null,
+    "precio": 6500,
     "imagen": "suavizante_comfort_frescor_intenso_1lt.png",
-    "categoria": "Suavizantes"
+    "categoria": "Suavizantes",
+    "pagina": 8,
+    "opciones": []
   },
   {
     "id": 232,
     "nombre": "Suavizante Comfort Lavanda 500ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3000,
     "imagen": "suavizante_comfort_lavanda_500ml.png",
-    "categoria": "Suavizantes"
+    "categoria": "Suavizantes",
+    "pagina": 8,
+    "opciones": []
   },
   {
     "id": 233,
     "nombre": "Suavizante Downy Brisa De Verano 350ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2500,
     "imagen": "suavizante_downy_brisa_de_verano_350ml.png",
-    "categoria": "Suavizantes"
+    "categoria": "Suavizantes",
+    "pagina": 8,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 6000
+      }
+    ]
   },
   {
     "id": 234,
     "nombre": "Suavizante Downy Brisa De Verano 500ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3490,
     "imagen": "suavizante_downy_brisa_de_verano_500ml.png",
-    "categoria": "Suavizantes"
+    "categoria": "Suavizantes",
+    "pagina": 8,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 9500
+      }
+    ]
   },
   {
     "id": 235,
     "nombre": "Suavizante Downy Brisa Tropical 350ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2500,
     "imagen": "suavizante_downy_brisa_tropical_350ml.png",
-    "categoria": "Suavizantes"
+    "categoria": "Suavizantes",
+    "pagina": 8,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 6000
+      }
+    ]
   },
   {
     "id": 236,
     "nombre": "Suavizante Downy Brisa Tropical 500ml",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3490,
     "imagen": "suavizante_downy_brisa_tropical_500ml.png",
-    "categoria": "Suavizantes"
+    "categoria": "Suavizantes",
+    "pagina": 8,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 9500
+      }
+    ]
   },
   {
     "id": 237,
     "nombre": "Suavizante Soft Clasico 1lt",
-    "descripcion": "",
-    "precio": null,
+    "precio": 2700,
     "imagen": "suavizante_soft_clasico_1lt.png",
-    "categoria": "Suavizantes"
+    "categoria": "Suavizantes",
+    "pagina": 9,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 7500
+      }
+    ]
   },
   {
     "id": 238,
     "nombre": "Suavizante Soft Piel Sensible 1lt",
-    "descripcion": "",
-    "precio": null,
+    "precio": 3100,
     "imagen": "suavizante_soft_piel_sensible_1lt.png",
-    "categoria": "Suavizantes"
+    "categoria": "Suavizantes",
+    "pagina": 9,
+    "opciones": [
+      {
+        "nombre": "Pack x3",
+        "precio": 8850
+      }
+    ]
+  },
+  {
+    "id": 239,
+    "nombre": "Babysec Super Premium Flex Care XXG · 27 un.",
+    "precio": 3900,
+    "categoria": "Pañales",
+    "pagina": 11,
+    "imagen": "babysec_super_premium_flex_xxg.png",
+    "opciones": [
+      {
+        "nombre": "Pack x8",
+        "precio": 28300
+      }
+    ],
+    "revision": "PDF pág. 11: pack x3 $3.600, revisar antes de publicar."
+  },
+  {
+    "id": 240,
+    "nombre": "Babysec Super Premium Comfort Care G · 38 un.",
+    "precio": 3900,
+    "categoria": "Pañales",
+    "pagina": 11,
+    "imagen": "babysec_super_premium_comfort_g.png",
+    "opciones": [
+      {
+        "nombre": "Pack x8",
+        "precio": 28300
+      }
+    ],
+    "revision": "PDF pág. 11: pack x3 $3.600, revisar antes de publicar."
+  },
+  {
+    "id": 241,
+    "nombre": "Vaso Tumbler Pink",
+    "precio": 15990,
+    "categoria": "Fanáticos",
+    "pagina": 28,
+    "imagen": "vaso_tumbler_pink.png",
+    "opciones": []
+  },
+  {
+    "id": 242,
+    "nombre": "Botella Mango Pink 650 ml",
+    "precio": 15990,
+    "categoria": "Fanáticos",
+    "pagina": 28,
+    "imagen": "botella_mango_pink_650ml.png",
+    "opciones": []
+  },
+  {
+    "id": 243,
+    "nombre": "Tazón Pink",
+    "precio": 8500,
+    "categoria": "Fanáticos",
+    "pagina": 28,
+    "imagen": "tazon_pink.png",
+    "opciones": []
   }
 ]
