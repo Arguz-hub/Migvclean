@@ -1,20 +1,10 @@
 [
   {
-    "id": 1,
-    "nombre": "Apósitos Cotidian Unico X20",
-    "precio": 4000,
-    "imagen": "apositos_cotidian_unico_x20.png",
-    "categoria": "Higiene personal",
-    "pagina": 13,
-    "opciones": []
-  },
-  {
     "id": 2,
     "nombre": "Detergente Aileda para Diluir Blue 500ml",
     "precio": 2890,
     "imagen": "detergente_aileda_ppara_diluir_blue_500ml.png",
     "categoria": "Detergentes",
-    "pagina": 7,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -24,7 +14,8 @@
         "nombre": "Pack x12",
         "precio": 32680
       }
-    ]
+    ],
+    "pagina": 7
   },
   {
     "id": 3,
@@ -32,13 +23,13 @@
     "precio": 12500,
     "imagen": "detergente_ariel_doble_poder_1_8lt.png",
     "categoria": "Detergentes",
-    "pagina": 7,
     "opciones": [
       {
         "nombre": "Pack x3",
         "precio": 30500
       }
-    ]
+    ],
+    "pagina": 7
   },
   {
     "id": 4,
@@ -46,13 +37,13 @@
     "precio": 5590,
     "imagen": "detergente_bio_campos_de_hielo_3l.png",
     "categoria": "Detergentes",
-    "pagina": 7,
     "opciones": [
       {
         "nombre": "Pack x3",
         "precio": 16770
       }
-    ]
+    ],
+    "pagina": 7
   },
   {
     "id": 5,
@@ -60,13 +51,13 @@
     "precio": 5590,
     "imagen": "detergente_bio_desierto_florido_3l.png",
     "categoria": "Detergentes",
-    "pagina": 7,
     "opciones": [
       {
         "nombre": "Pack x3",
         "precio": 16770
       }
-    ]
+    ],
+    "pagina": 7
   },
   {
     "id": 6,
@@ -74,7 +65,6 @@
     "precio": 3400,
     "imagen": "detergente_igeniz_para_diluir_500ml.png",
     "categoria": "Detergentes",
-    "pagina": 6,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -84,7 +74,8 @@
         "nombre": "Pack x12",
         "precio": 35200
       }
-    ]
+    ],
+    "pagina": 6
   },
   {
     "id": 7,
@@ -92,8 +83,8 @@
     "precio": 2150,
     "imagen": "suavizante_poett_variedades_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 15,
-    "opciones": []
+    "opciones": [],
+    "pagina": 15
   },
   {
     "id": 8,
@@ -101,8 +92,8 @@
     "precio": 2150,
     "imagen": "suavizante_poett_concentrado_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 15,
-    "opciones": []
+    "opciones": [],
+    "pagina": 15
   },
   {
     "id": 9,
@@ -110,8 +101,8 @@
     "precio": 2300,
     "imagen": "limpiador_aileda_variedades_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 16,
-    "opciones": []
+    "opciones": [],
+    "pagina": 16
   },
   {
     "id": 10,
@@ -119,8 +110,8 @@
     "precio": 2000,
     "imagen": "limpiador_aileda_aromas_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 16,
-    "opciones": []
+    "opciones": [],
+    "pagina": 16
   },
   {
     "id": 11,
@@ -128,8 +119,8 @@
     "precio": 3690,
     "imagen": "lavalozas_aileda_naranja_01.png",
     "categoria": "Lavalozas",
-    "pagina": 17,
-    "opciones": []
+    "opciones": [],
+    "pagina": 17
   },
   {
     "id": 12,
@@ -137,8 +128,8 @@
     "precio": 3690,
     "imagen": "lavalozas_aileda_verde_01.png",
     "categoria": "Lavalozas",
-    "pagina": 17,
-    "opciones": []
+    "opciones": [],
+    "pagina": 17
   },
   {
     "id": 13,
@@ -146,8 +137,8 @@
     "precio": 3100,
     "imagen": "detergente_aileda_polvo_01.png",
     "categoria": "Lavalozas",
-    "pagina": 17,
-    "opciones": []
+    "opciones": [],
+    "pagina": 17
   },
   {
     "id": 14,
@@ -155,8 +146,8 @@
     "precio": 3100,
     "imagen": "detergente_aileda_polvo_02.png",
     "categoria": "Lavalozas",
-    "pagina": 17,
-    "opciones": []
+    "opciones": [],
+    "pagina": 17
   },
   {
     "id": 15,
@@ -164,8 +155,8 @@
     "precio": 2000,
     "imagen": "detergente_fuzol_variedad_01.png",
     "categoria": "Lavalozas",
-    "pagina": 17,
-    "opciones": []
+    "opciones": [],
+    "pagina": 17
   },
   {
     "id": 16,
@@ -173,8 +164,8 @@
     "precio": 2000,
     "imagen": "detergente_fuzol_variedad_02.png",
     "categoria": "Lavalozas",
-    "pagina": 17,
-    "opciones": []
+    "opciones": [],
+    "pagina": 17
   },
   {
     "id": 17,
@@ -182,8 +173,8 @@
     "precio": 2000,
     "imagen": "lavalozas_virginia_01.png",
     "categoria": "Lavalozas",
-    "pagina": 17,
-    "opciones": []
+    "opciones": [],
+    "pagina": 17
   },
   {
     "id": 18,
@@ -191,8 +182,8 @@
     "precio": 2000,
     "imagen": "lavalozas_virginia_verde_01.png",
     "categoria": "Lavalozas",
-    "pagina": 17,
-    "opciones": []
+    "opciones": [],
+    "pagina": 17
   },
   {
     "id": 19,
@@ -200,8 +191,8 @@
     "precio": 2200,
     "imagen": "limpiador_clorinda_gel_01.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 18,
-    "opciones": []
+    "opciones": [],
+    "pagina": 18
   },
   {
     "id": 20,
@@ -209,8 +200,8 @@
     "precio": 2200,
     "imagen": "limpiador_clorinda_gel_02.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 18,
-    "opciones": []
+    "opciones": [],
+    "pagina": 18
   },
   {
     "id": 21,
@@ -218,8 +209,8 @@
     "precio": 2200,
     "imagen": "limpiador_clorinda_gel_03.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 18,
-    "opciones": []
+    "opciones": [],
+    "pagina": 18
   },
   {
     "id": 22,
@@ -227,8 +218,8 @@
     "precio": 2200,
     "imagen": "limpiador_clorinda_gel_04.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 18,
-    "opciones": []
+    "opciones": [],
+    "pagina": 18
   },
   {
     "id": 23,
@@ -236,8 +227,8 @@
     "precio": 3000,
     "imagen": "cloro_clorox_express_01.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 18,
-    "opciones": []
+    "opciones": [],
+    "pagina": 18
   },
   {
     "id": 24,
@@ -245,8 +236,8 @@
     "precio": 3000,
     "imagen": "cloro_clorox_express_02.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 18,
-    "opciones": []
+    "opciones": [],
+    "pagina": 18
   },
   {
     "id": 25,
@@ -254,8 +245,8 @@
     "precio": 2350,
     "imagen": "limpiador_igenix_01.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 19,
-    "opciones": []
+    "opciones": [],
+    "pagina": 19
   },
   {
     "id": 26,
@@ -263,8 +254,8 @@
     "precio": 2350,
     "imagen": "limpiador_igenix_02.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 19,
-    "opciones": []
+    "opciones": [],
+    "pagina": 19
   },
   {
     "id": 27,
@@ -272,8 +263,8 @@
     "precio": 2350,
     "imagen": "limpiador_igenix_03.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 19,
-    "opciones": []
+    "opciones": [],
+    "pagina": 19
   },
   {
     "id": 28,
@@ -281,8 +272,8 @@
     "precio": 2000,
     "imagen": "limpiador_multiuso_variedades_01.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 19,
-    "opciones": []
+    "opciones": [],
+    "pagina": 19
   },
   {
     "id": 29,
@@ -290,8 +281,8 @@
     "precio": 2000,
     "imagen": "cloro_gel_impeke_01.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 19,
-    "opciones": []
+    "opciones": [],
+    "pagina": 19
   },
   {
     "id": 30,
@@ -299,8 +290,8 @@
     "precio": 2000,
     "imagen": "cloro_gel_impeke_02.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 19,
-    "opciones": []
+    "opciones": [],
+    "pagina": 19
   },
   {
     "id": 31,
@@ -308,8 +299,8 @@
     "precio": 2000,
     "imagen": "cloro_gel_impeke_03.png",
     "categoria": "Cloros y desinfectantes",
-    "pagina": 19,
-    "opciones": []
+    "opciones": [],
+    "pagina": 19
   },
   {
     "id": 32,
@@ -317,7 +308,6 @@
     "precio": 550,
     "imagen": "bolsa_basura_aileda_01.png",
     "categoria": "Bolsas",
-    "pagina": 20,
     "opciones": [
       {
         "nombre": "70 × 90 cm · 11 un.",
@@ -332,6 +322,7 @@
         "precio": 1750
       }
     ],
+    "pagina": 20,
     "unidad": "50 × 70 cm · 11 un."
   },
   {
@@ -340,8 +331,8 @@
     "precio": 2000,
     "imagen": "pastillas_lavavajillas_01.png",
     "categoria": "Baño",
-    "pagina": 21,
-    "opciones": []
+    "opciones": [],
+    "pagina": 21
   },
   {
     "id": 34,
@@ -349,8 +340,8 @@
     "precio": 2000,
     "imagen": "pastillas_lavavajillas_02.png",
     "categoria": "Baño",
-    "pagina": 21,
-    "opciones": []
+    "opciones": [],
+    "pagina": 21
   },
   {
     "id": 35,
@@ -358,8 +349,8 @@
     "precio": 4000,
     "imagen": "pastillas_lavavajillas_igenix_01.png",
     "categoria": "Baño",
-    "pagina": 21,
-    "opciones": []
+    "opciones": [],
+    "pagina": 21
   },
   {
     "id": 36,
@@ -367,8 +358,8 @@
     "precio": 3000,
     "imagen": "pastillas_lavavajillas_excell_01.png",
     "categoria": "Baño",
-    "pagina": 21,
-    "opciones": []
+    "opciones": [],
+    "pagina": 21
   },
   {
     "id": 37,
@@ -376,8 +367,8 @@
     "precio": 1500,
     "imagen": "limpiador_inodoro_pato_01.png",
     "categoria": "Baño",
-    "pagina": 21,
-    "opciones": []
+    "opciones": [],
+    "pagina": 21
   },
   {
     "id": 38,
@@ -385,8 +376,8 @@
     "precio": 1500,
     "imagen": "limpiador_inodoro_pato_02.png",
     "categoria": "Baño",
-    "pagina": 21,
-    "opciones": []
+    "opciones": [],
+    "pagina": 21
   },
   {
     "id": 39,
@@ -394,8 +385,8 @@
     "precio": 1500,
     "imagen": "limpiador_inodoro_pato_03.png",
     "categoria": "Baño",
-    "pagina": 21,
-    "opciones": []
+    "opciones": [],
+    "pagina": 21
   },
   {
     "id": 40,
@@ -403,8 +394,8 @@
     "precio": 2000,
     "imagen": "toalla_humeda_don_ahorrito_01.png",
     "categoria": "Paños y traperos",
-    "pagina": 22,
-    "opciones": []
+    "opciones": [],
+    "pagina": 22
   },
   {
     "id": 41,
@@ -412,8 +403,8 @@
     "precio": 2000,
     "imagen": "toalla_humeda_don_ahorrito_02.png",
     "categoria": "Paños y traperos",
-    "pagina": 22,
-    "opciones": []
+    "opciones": [],
+    "pagina": 22
   },
   {
     "id": 42,
@@ -421,8 +412,8 @@
     "precio": 2000,
     "imagen": "toalla_humeda_don_ahorrito_03.png",
     "categoria": "Paños y traperos",
-    "pagina": 22,
-    "opciones": []
+    "opciones": [],
+    "pagina": 22
   },
   {
     "id": 43,
@@ -430,8 +421,8 @@
     "precio": 3000,
     "imagen": "toalla_desinfectante_virutex_01.png",
     "categoria": "Paños y traperos",
-    "pagina": 22,
-    "opciones": []
+    "opciones": [],
+    "pagina": 22
   },
   {
     "id": 44,
@@ -439,8 +430,8 @@
     "precio": 3000,
     "imagen": "toalla_desinfectante_virutex_02.png",
     "categoria": "Paños y traperos",
-    "pagina": 22,
-    "opciones": []
+    "opciones": [],
+    "pagina": 22
   },
   {
     "id": 45,
@@ -448,8 +439,8 @@
     "precio": 3500,
     "imagen": "toalla_limpieza_virutex_01.png",
     "categoria": "Paños y traperos",
-    "pagina": 22,
-    "opciones": []
+    "opciones": [],
+    "pagina": 22
   },
   {
     "id": 46,
@@ -457,8 +448,8 @@
     "precio": 2550,
     "imagen": "trapero_humedo_excell_01.png",
     "categoria": "Paños y traperos",
-    "pagina": 22,
-    "opciones": []
+    "opciones": [],
+    "pagina": 22
   },
   {
     "id": 47,
@@ -466,8 +457,8 @@
     "precio": 2550,
     "imagen": "trapero_humedo_excell_02.png",
     "categoria": "Paños y traperos",
-    "pagina": 22,
-    "opciones": []
+    "opciones": [],
+    "pagina": 22
   },
   {
     "id": 48,
@@ -475,8 +466,8 @@
     "precio": 2550,
     "imagen": "trapero_humedo_aileda_01.png",
     "categoria": "Paños y traperos",
-    "pagina": 22,
-    "opciones": []
+    "opciones": [],
+    "pagina": 22
   },
   {
     "id": 49,
@@ -484,8 +475,8 @@
     "precio": 2550,
     "imagen": "trapero_humedo_aileda_02.png",
     "categoria": "Paños y traperos",
-    "pagina": 22,
-    "opciones": []
+    "opciones": [],
+    "pagina": 22
   },
   {
     "id": 50,
@@ -493,8 +484,8 @@
     "precio": 2550,
     "imagen": "trapero_humedo_aileda_03.png",
     "categoria": "Paños y traperos",
-    "pagina": 22,
-    "opciones": []
+    "opciones": [],
+    "pagina": 22
   },
   {
     "id": 51,
@@ -502,8 +493,8 @@
     "precio": 2000,
     "imagen": "jabon_liquido_le_sancy_01.png",
     "categoria": "Jabones",
-    "pagina": 23,
-    "opciones": []
+    "opciones": [],
+    "pagina": 23
   },
   {
     "id": 52,
@@ -511,8 +502,8 @@
     "precio": 2000,
     "imagen": "jabon_liquido_le_sancy_02.png",
     "categoria": "Jabones",
-    "pagina": 23,
-    "opciones": []
+    "opciones": [],
+    "pagina": 23
   },
   {
     "id": 53,
@@ -520,8 +511,8 @@
     "precio": 2000,
     "imagen": "jabon_liquido_le_sancy_03.png",
     "categoria": "Jabones",
-    "pagina": 23,
-    "opciones": []
+    "opciones": [],
+    "pagina": 23
   },
   {
     "id": 54,
@@ -529,8 +520,8 @@
     "precio": 2000,
     "imagen": "jabon_liquido_aileda_01.png",
     "categoria": "Jabones",
-    "pagina": 23,
-    "opciones": []
+    "opciones": [],
+    "pagina": 23
   },
   {
     "id": 55,
@@ -538,8 +529,8 @@
     "precio": 1000,
     "imagen": "jabon_liquido_aileda_02.png",
     "categoria": "Jabones",
-    "pagina": 23,
-    "opciones": []
+    "opciones": [],
+    "pagina": 23
   },
   {
     "id": 56,
@@ -547,8 +538,8 @@
     "precio": 1000,
     "imagen": "jabon_liquido_aileda_03.png",
     "categoria": "Jabones",
-    "pagina": 23,
-    "opciones": []
+    "opciones": [],
+    "pagina": 23
   },
   {
     "id": 57,
@@ -556,8 +547,8 @@
     "precio": 1000,
     "imagen": "jabon_liquido_aileda_04.png",
     "categoria": "Jabones",
-    "pagina": 23,
-    "opciones": []
+    "opciones": [],
+    "pagina": 23
   },
   {
     "id": 58,
@@ -565,8 +556,8 @@
     "precio": 2000,
     "imagen": "jabon_liquido_aileda_05.png",
     "categoria": "Jabones",
-    "pagina": 23,
-    "opciones": []
+    "opciones": [],
+    "pagina": 23
   },
   {
     "id": 59,
@@ -574,8 +565,8 @@
     "precio": 2000,
     "imagen": "jabon_liquido_aileda_06.png",
     "categoria": "Jabones",
-    "pagina": 23,
-    "opciones": []
+    "opciones": [],
+    "pagina": 23
   },
   {
     "id": 60,
@@ -583,8 +574,8 @@
     "precio": 2000,
     "imagen": "jabon_liquido_aileda_07.png",
     "categoria": "Jabones",
-    "pagina": 23,
-    "opciones": []
+    "opciones": [],
+    "pagina": 23
   },
   {
     "id": 61,
@@ -592,8 +583,8 @@
     "precio": 1000,
     "imagen": "jabon_liquido_aileda_08.png",
     "categoria": "Jabones",
-    "pagina": 23,
-    "opciones": []
+    "opciones": [],
+    "pagina": 23
   },
   {
     "id": 62,
@@ -601,8 +592,8 @@
     "precio": 1550,
     "imagen": "jabon_liquido_repuesto_01.png",
     "categoria": "Jabones",
-    "pagina": 24,
-    "opciones": []
+    "opciones": [],
+    "pagina": 24
   },
   {
     "id": 63,
@@ -610,8 +601,8 @@
     "precio": 1550,
     "imagen": "jabon_liquido_repuesto_02.png",
     "categoria": "Jabones",
-    "pagina": 24,
-    "opciones": []
+    "opciones": [],
+    "pagina": 24
   },
   {
     "id": 64,
@@ -619,8 +610,8 @@
     "precio": 1550,
     "imagen": "jabon_liquido_repuesto_03.png",
     "categoria": "Jabones",
-    "pagina": 24,
-    "opciones": []
+    "opciones": [],
+    "pagina": 24
   },
   {
     "id": 65,
@@ -628,8 +619,8 @@
     "precio": 2000,
     "imagen": "jabon_liquido_variedades_01.png",
     "categoria": "Jabones",
-    "pagina": 24,
-    "opciones": []
+    "opciones": [],
+    "pagina": 24
   },
   {
     "id": 66,
@@ -637,8 +628,8 @@
     "precio": 2000,
     "imagen": "jabon_liquido_sin_identificar_01.png",
     "categoria": "Jabones",
-    "pagina": 24,
-    "opciones": []
+    "opciones": [],
+    "pagina": 24
   },
   {
     "id": 67,
@@ -646,8 +637,8 @@
     "precio": 2700,
     "imagen": "jabon_liquido_sin_identificar_02.png",
     "categoria": "Jabones",
-    "pagina": 24,
-    "opciones": []
+    "opciones": [],
+    "pagina": 24
   },
   {
     "id": 68,
@@ -655,8 +646,8 @@
     "precio": 2700,
     "imagen": "jabon_liquido_sin_identificar_03.png",
     "categoria": "Jabones",
-    "pagina": 24,
-    "opciones": []
+    "opciones": [],
+    "pagina": 24
   },
   {
     "id": 69,
@@ -664,8 +655,8 @@
     "precio": 2700,
     "imagen": "jabon_liquido_sin_identificar_04.png",
     "categoria": "Jabones",
-    "pagina": 24,
-    "opciones": []
+    "opciones": [],
+    "pagina": 24
   },
   {
     "id": 70,
@@ -673,8 +664,8 @@
     "precio": 2800,
     "imagen": "jabon_liquido_variedades_02.png",
     "categoria": "Jabones",
-    "pagina": 25,
-    "opciones": []
+    "opciones": [],
+    "pagina": 25
   },
   {
     "id": 71,
@@ -682,8 +673,8 @@
     "precio": 1500,
     "imagen": "jabon_liquido_variedades_03.png",
     "categoria": "Jabones",
-    "pagina": 25,
-    "opciones": []
+    "opciones": [],
+    "pagina": 25
   },
   {
     "id": 72,
@@ -691,8 +682,8 @@
     "precio": 1500,
     "imagen": "limpiador_aromatico_variedad_01.png",
     "categoria": "Jabones",
-    "pagina": 25,
-    "opciones": []
+    "opciones": [],
+    "pagina": 25
   },
   {
     "id": 73,
@@ -700,8 +691,8 @@
     "precio": 1500,
     "imagen": "limpiador_aromatico_variedad_02.png",
     "categoria": "Jabones",
-    "pagina": 25,
-    "opciones": []
+    "opciones": [],
+    "pagina": 25
   },
   {
     "id": 74,
@@ -709,8 +700,8 @@
     "precio": 1300,
     "imagen": "toallas_higienicas_nosotras_01.png",
     "categoria": "Higiene femenina",
-    "pagina": 26,
-    "opciones": []
+    "opciones": [],
+    "pagina": 26
   },
   {
     "id": 75,
@@ -718,8 +709,8 @@
     "precio": 1300,
     "imagen": "toallas_higienicas_nosotras_02.png",
     "categoria": "Higiene femenina",
-    "pagina": 26,
-    "opciones": []
+    "opciones": [],
+    "pagina": 26
   },
   {
     "id": 76,
@@ -727,8 +718,8 @@
     "precio": 1300,
     "imagen": "toallas_higienicas_nosotras_03.png",
     "categoria": "Higiene femenina",
-    "pagina": 26,
-    "opciones": []
+    "opciones": [],
+    "pagina": 26
   },
   {
     "id": 77,
@@ -736,8 +727,8 @@
     "precio": 1500,
     "imagen": "toallas_higienicas_nosotras_04.png",
     "categoria": "Higiene femenina",
-    "pagina": 26,
-    "opciones": []
+    "opciones": [],
+    "pagina": 26
   },
   {
     "id": 78,
@@ -745,8 +736,8 @@
     "precio": 1500,
     "imagen": "toallas_higienicas_nosotras_05.png",
     "categoria": "Higiene femenina",
-    "pagina": 26,
-    "opciones": []
+    "opciones": [],
+    "pagina": 26
   },
   {
     "id": 79,
@@ -754,8 +745,8 @@
     "precio": 1900,
     "imagen": "toallas_higienicas_nosotras_06.png",
     "categoria": "Higiene femenina",
-    "pagina": 26,
-    "opciones": []
+    "opciones": [],
+    "pagina": 26
   },
   {
     "id": 80,
@@ -763,8 +754,8 @@
     "precio": 1100,
     "imagen": "protectores_diarios_nosotras_01.png",
     "categoria": "Higiene femenina",
-    "pagina": 26,
-    "opciones": []
+    "opciones": [],
+    "pagina": 26
   },
   {
     "id": 81,
@@ -772,8 +763,8 @@
     "precio": 3000,
     "imagen": "protectores_diarios_nosotras_02.png",
     "categoria": "Higiene femenina",
-    "pagina": 26,
-    "opciones": []
+    "opciones": [],
+    "pagina": 26
   },
   {
     "id": 82,
@@ -781,8 +772,8 @@
     "precio": 1900,
     "imagen": "toallas_higienicas_ladysoft_01.png",
     "categoria": "Higiene femenina",
-    "pagina": 27,
-    "opciones": []
+    "opciones": [],
+    "pagina": 27
   },
   {
     "id": 83,
@@ -790,8 +781,8 @@
     "precio": 1500,
     "imagen": "toallas_higienicas_ladysoft_02.png",
     "categoria": "Higiene femenina",
-    "pagina": 27,
-    "opciones": []
+    "opciones": [],
+    "pagina": 27
   },
   {
     "id": 84,
@@ -799,8 +790,8 @@
     "precio": 1300,
     "imagen": "toallas_higienicas_ladysoft_03.png",
     "categoria": "Higiene femenina",
-    "pagina": 27,
-    "opciones": []
+    "opciones": [],
+    "pagina": 27
   },
   {
     "id": 85,
@@ -808,8 +799,8 @@
     "precio": 1500,
     "imagen": "toallas_higienicas_ladysoft_04.png",
     "categoria": "Higiene femenina",
-    "pagina": 27,
-    "opciones": []
+    "opciones": [],
+    "pagina": 27
   },
   {
     "id": 86,
@@ -817,8 +808,8 @@
     "precio": 1700,
     "imagen": "toallas_higienicas_ladysoft_05.png",
     "categoria": "Higiene femenina",
-    "pagina": 27,
-    "opciones": []
+    "opciones": [],
+    "pagina": 27
   },
   {
     "id": 87,
@@ -826,8 +817,8 @@
     "precio": 1500,
     "imagen": "toallas_higienicas_ladysoft_06.png",
     "categoria": "Higiene femenina",
-    "pagina": 27,
-    "opciones": []
+    "opciones": [],
+    "pagina": 27
   },
   {
     "id": 88,
@@ -835,8 +826,8 @@
     "precio": 2000,
     "imagen": "toallas_higienicas_ladysoft_07.png",
     "categoria": "Higiene femenina",
-    "pagina": 27,
-    "opciones": []
+    "opciones": [],
+    "pagina": 27
   },
   {
     "id": 89,
@@ -844,8 +835,8 @@
     "precio": 2000,
     "imagen": "toallas_higienicas_ladysoft_08.png",
     "categoria": "Higiene femenina",
-    "pagina": 27,
-    "opciones": []
+    "opciones": [],
+    "pagina": 27
   },
   {
     "id": 90,
@@ -853,8 +844,8 @@
     "precio": 1500,
     "imagen": "toallas_higienicas_ladysoft_09.png",
     "categoria": "Higiene femenina",
-    "pagina": 27,
-    "opciones": []
+    "opciones": [],
+    "pagina": 27
   },
   {
     "id": 91,
@@ -862,8 +853,8 @@
     "precio": 8500,
     "imagen": "tazas_promocionales_01.png",
     "categoria": "Fanáticos",
-    "pagina": 29,
-    "opciones": []
+    "opciones": [],
+    "pagina": 29
   },
   {
     "id": 92,
@@ -871,8 +862,8 @@
     "precio": 8300,
     "imagen": "vasos_termicos_promocionales_01.png",
     "categoria": "Fanáticos",
-    "pagina": 29,
-    "opciones": []
+    "opciones": [],
+    "pagina": 29
   },
   {
     "id": 93,
@@ -880,8 +871,8 @@
     "precio": 4990,
     "imagen": "tapas_para_termo_01.png",
     "categoria": "Fanáticos",
-    "pagina": 29,
-    "opciones": []
+    "opciones": [],
+    "pagina": 29
   },
   {
     "id": 94,
@@ -889,8 +880,8 @@
     "precio": 12690,
     "imagen": "bombillas_reutilizables_01.png",
     "categoria": "Fanáticos",
-    "pagina": 30,
-    "opciones": []
+    "opciones": [],
+    "pagina": 30
   },
   {
     "id": 95,
@@ -898,8 +889,8 @@
     "precio": 10690,
     "imagen": "vasos_termicos_01.png",
     "categoria": "Fanáticos",
-    "pagina": 30,
-    "opciones": []
+    "opciones": [],
+    "pagina": 30
   },
   {
     "id": 96,
@@ -907,8 +898,8 @@
     "precio": 14990,
     "imagen": "vaso_termico_promocional_01.png",
     "categoria": "Fanáticos",
-    "pagina": 30,
-    "opciones": []
+    "opciones": [],
+    "pagina": 30
   },
   {
     "id": 97,
@@ -916,8 +907,8 @@
     "precio": 14990,
     "imagen": "vaso_alargado_promocional_01.png",
     "categoria": "Fanáticos",
-    "pagina": 30,
-    "opciones": []
+    "opciones": [],
+    "pagina": 30
   },
   {
     "id": 98,
@@ -925,8 +916,8 @@
     "precio": 6990,
     "imagen": "vaso_alargado_promocional_02.png",
     "categoria": "Fanáticos",
-    "pagina": 31,
-    "opciones": []
+    "opciones": [],
+    "pagina": 31
   },
   {
     "id": 99,
@@ -934,8 +925,8 @@
     "precio": 6000,
     "imagen": "vasos_de_vidrio_01.png",
     "categoria": "Fanáticos",
-    "pagina": 31,
-    "opciones": []
+    "opciones": [],
+    "pagina": 31
   },
   {
     "id": 100,
@@ -943,8 +934,8 @@
     "precio": 17990,
     "imagen": "tazas_apilables_01.png",
     "categoria": "Fanáticos",
-    "pagina": 32,
-    "opciones": []
+    "opciones": [],
+    "pagina": 32
   },
   {
     "id": 101,
@@ -952,8 +943,8 @@
     "precio": 17990,
     "imagen": "tazas_apilables_02.png",
     "categoria": "Fanáticos",
-    "pagina": 32,
-    "opciones": []
+    "opciones": [],
+    "pagina": 32
   },
   {
     "id": 102,
@@ -961,8 +952,8 @@
     "precio": 9000,
     "imagen": "vaso_termico_01.png",
     "categoria": "Fanáticos",
-    "pagina": 32,
-    "opciones": []
+    "opciones": [],
+    "pagina": 32
   },
   {
     "id": 103,
@@ -970,8 +961,8 @@
     "precio": 6990,
     "imagen": "bolso_promocional_01.png",
     "categoria": "Fanáticos",
-    "pagina": 33,
-    "opciones": []
+    "opciones": [],
+    "pagina": 33
   },
   {
     "id": 104,
@@ -979,8 +970,8 @@
     "precio": 6990,
     "imagen": "set_promocional_01.png",
     "categoria": "Fanáticos",
-    "pagina": 33,
-    "opciones": []
+    "opciones": [],
+    "pagina": 33
   },
   {
     "id": 105,
@@ -988,8 +979,8 @@
     "precio": 6000,
     "imagen": "vajilla_promocional_01.png",
     "categoria": "Fanáticos",
-    "pagina": 33,
-    "opciones": []
+    "opciones": [],
+    "pagina": 33
   },
   {
     "id": 106,
@@ -997,8 +988,8 @@
     "precio": 6000,
     "imagen": "vajilla_promocional_02.png",
     "categoria": "Fanáticos",
-    "pagina": 33,
-    "opciones": []
+    "opciones": [],
+    "pagina": 33
   },
   {
     "id": 107,
@@ -1006,8 +997,8 @@
     "precio": 8000,
     "imagen": "vajilla_promocional_03.png",
     "categoria": "Fanáticos",
-    "pagina": 33,
-    "opciones": []
+    "opciones": [],
+    "pagina": 33
   },
   {
     "id": 108,
@@ -1015,8 +1006,8 @@
     "precio": 8000,
     "imagen": "vajilla_promocional_04.png",
     "categoria": "Fanáticos",
-    "pagina": 33,
-    "opciones": []
+    "opciones": [],
+    "pagina": 33
   },
   {
     "id": 109,
@@ -1024,8 +1015,8 @@
     "precio": 4590,
     "imagen": "cubiertos_infantiles_01.png",
     "categoria": "Fanáticos",
-    "pagina": 33,
-    "opciones": []
+    "opciones": [],
+    "pagina": 33
   },
   {
     "id": 110,
@@ -1033,8 +1024,8 @@
     "precio": 4590,
     "imagen": "cubiertos_infantiles_02.png",
     "categoria": "Fanáticos",
-    "pagina": 33,
-    "opciones": []
+    "opciones": [],
+    "pagina": 33
   },
   {
     "id": 111,
@@ -1042,8 +1033,8 @@
     "precio": 7000,
     "imagen": "tazas_promocionales_02.png",
     "categoria": "Fanáticos",
-    "pagina": 34,
-    "opciones": []
+    "opciones": [],
+    "pagina": 34
   },
   {
     "id": 112,
@@ -1051,8 +1042,8 @@
     "precio": 7990,
     "imagen": "taza_termica_01.png",
     "categoria": "Fanáticos",
-    "pagina": 34,
-    "opciones": []
+    "opciones": [],
+    "pagina": 34
   },
   {
     "id": 113,
@@ -1060,8 +1051,8 @@
     "precio": 7990,
     "imagen": "jarro_termico_01.png",
     "categoria": "Fanáticos",
-    "pagina": 34,
-    "opciones": []
+    "opciones": [],
+    "pagina": 34
   },
   {
     "id": 114,
@@ -1069,8 +1060,8 @@
     "precio": 20000,
     "imagen": "vasos_de_cerveza_01.png",
     "categoria": "Fanáticos",
-    "pagina": 34,
-    "opciones": []
+    "opciones": [],
+    "pagina": 34
   },
   {
     "id": 115,
@@ -1078,8 +1069,8 @@
     "precio": 20000,
     "imagen": "vasos_de_cerveza_02.png",
     "categoria": "Fanáticos",
-    "pagina": 34,
-    "opciones": []
+    "opciones": [],
+    "pagina": 34
   },
   {
     "id": 116,
@@ -1087,8 +1078,8 @@
     "precio": 9500,
     "imagen": "botellas_infantiles_01.png",
     "categoria": "Botellas y termos",
-    "pagina": 35,
-    "opciones": []
+    "opciones": [],
+    "pagina": 35
   },
   {
     "id": 117,
@@ -1096,8 +1087,8 @@
     "precio": 11500,
     "imagen": "botellas_infantiles_02.png",
     "categoria": "Botellas y termos",
-    "pagina": 35,
-    "opciones": []
+    "opciones": [],
+    "pagina": 35
   },
   {
     "id": 118,
@@ -1105,8 +1096,8 @@
     "precio": 8500,
     "imagen": "botellas_infantiles_03.png",
     "categoria": "Botellas y termos",
-    "pagina": 35,
-    "opciones": []
+    "opciones": [],
+    "pagina": 35
   },
   {
     "id": 119,
@@ -1114,8 +1105,8 @@
     "precio": 8500,
     "imagen": "botellas_infantiles_04.png",
     "categoria": "Botellas y termos",
-    "pagina": 35,
-    "opciones": []
+    "opciones": [],
+    "pagina": 35
   },
   {
     "id": 120,
@@ -1123,8 +1114,8 @@
     "precio": 13500,
     "imagen": "vasos_termicos_02.png",
     "categoria": "Botellas y termos",
-    "pagina": 36,
-    "opciones": []
+    "opciones": [],
+    "pagina": 36
   },
   {
     "id": 121,
@@ -1132,8 +1123,8 @@
     "precio": 13500,
     "imagen": "botellas_termicas_01.png",
     "categoria": "Botellas y termos",
-    "pagina": 36,
-    "opciones": []
+    "opciones": [],
+    "pagina": 36
   },
   {
     "id": 122,
@@ -1141,8 +1132,8 @@
     "precio": 15000,
     "imagen": "taza_infantil_01.png",
     "categoria": "Botellas y termos",
-    "pagina": 36,
-    "opciones": []
+    "opciones": [],
+    "pagina": 36
   },
   {
     "id": 123,
@@ -1150,8 +1141,8 @@
     "precio": 15000,
     "imagen": "taza_infantil_02.png",
     "categoria": "Botellas y termos",
-    "pagina": 36,
-    "opciones": []
+    "opciones": [],
+    "pagina": 36
   },
   {
     "id": 124,
@@ -1159,8 +1150,8 @@
     "precio": 15000,
     "imagen": "vaso_infantil_con_tapa_01.png",
     "categoria": "Botellas y termos",
-    "pagina": 36,
-    "opciones": []
+    "opciones": [],
+    "pagina": 36
   },
   {
     "id": 125,
@@ -1168,8 +1159,8 @@
     "precio": 15000,
     "imagen": "vaso_infantil_con_tapa_02.png",
     "categoria": "Botellas y termos",
-    "pagina": 36,
-    "opciones": []
+    "opciones": [],
+    "pagina": 36
   },
   {
     "id": 126,
@@ -1177,8 +1168,8 @@
     "precio": 15000,
     "imagen": "taza_infantil_03.png",
     "categoria": "Botellas y termos",
-    "pagina": 36,
-    "opciones": []
+    "opciones": [],
+    "pagina": 36
   },
   {
     "id": 127,
@@ -1186,8 +1177,8 @@
     "precio": 15000,
     "imagen": "vasos_infantiles_01.png",
     "categoria": "Botellas y termos",
-    "pagina": 37,
-    "opciones": []
+    "opciones": [],
+    "pagina": 37
   },
   {
     "id": 128,
@@ -1195,8 +1186,8 @@
     "precio": 7000,
     "imagen": "vasos_infantiles_02.png",
     "categoria": "Botellas y termos",
-    "pagina": 37,
-    "opciones": []
+    "opciones": [],
+    "pagina": 37
   },
   {
     "id": 129,
@@ -1204,8 +1195,8 @@
     "precio": 7000,
     "imagen": "tazas_infantiles_01.png",
     "categoria": "Tazas y vasos",
-    "pagina": 37,
-    "opciones": []
+    "opciones": [],
+    "pagina": 37
   },
   {
     "id": 130,
@@ -1213,8 +1204,8 @@
     "precio": 6000,
     "imagen": "vasos_infantiles_03.png",
     "categoria": "Tazas y vasos",
-    "pagina": 37,
-    "opciones": []
+    "opciones": [],
+    "pagina": 37
   },
   {
     "id": 131,
@@ -1222,8 +1213,8 @@
     "precio": 3500,
     "imagen": "contenedores_pequenos_01.png",
     "categoria": "Colación",
-    "pagina": 38,
-    "opciones": []
+    "opciones": [],
+    "pagina": 38
   },
   {
     "id": 132,
@@ -1231,8 +1222,8 @@
     "precio": 5500,
     "imagen": "accesorios_infantiles_01.png",
     "categoria": "Colación",
-    "pagina": 38,
-    "opciones": []
+    "opciones": [],
+    "pagina": 38
   },
   {
     "id": 133,
@@ -1240,8 +1231,8 @@
     "precio": 5500,
     "imagen": "accesorios_infantiles_02.png",
     "categoria": "Colación",
-    "pagina": 38,
-    "opciones": []
+    "opciones": [],
+    "pagina": 38
   },
   {
     "id": 134,
@@ -1249,8 +1240,8 @@
     "precio": 3500,
     "imagen": "botellas_deportivas_01.png",
     "categoria": "Colación",
-    "pagina": 38,
-    "opciones": []
+    "opciones": [],
+    "pagina": 38
   },
   {
     "id": 135,
@@ -1258,8 +1249,8 @@
     "precio": 3000,
     "imagen": "contenedores_plasticos_01.png",
     "categoria": "Colación",
-    "pagina": 38,
-    "opciones": []
+    "opciones": [],
+    "pagina": 38
   },
   {
     "id": 136,
@@ -1267,8 +1258,8 @@
     "precio": 3300,
     "imagen": "botellas_infantiles_05.png",
     "categoria": "Botellas y termos",
-    "pagina": 39,
-    "opciones": []
+    "opciones": [],
+    "pagina": 39
   },
   {
     "id": 137,
@@ -1276,8 +1267,8 @@
     "precio": 5000,
     "imagen": "botellas_infantiles_06.png",
     "categoria": "Botellas y termos",
-    "pagina": 39,
-    "opciones": []
+    "opciones": [],
+    "pagina": 39
   },
   {
     "id": 138,
@@ -1285,8 +1276,8 @@
     "precio": 5500,
     "imagen": "botellas_infantiles_07.png",
     "categoria": "Botellas y termos",
-    "pagina": 39,
-    "opciones": []
+    "opciones": [],
+    "pagina": 39
   },
   {
     "id": 139,
@@ -1294,8 +1285,8 @@
     "precio": 4000,
     "imagen": "botellas_contenedoras_01.png",
     "categoria": "Botellas y termos",
-    "pagina": 39,
-    "opciones": []
+    "opciones": [],
+    "pagina": 39
   },
   {
     "id": 140,
@@ -1303,8 +1294,8 @@
     "precio": 6000,
     "imagen": "botellas_deportivas_02.png",
     "categoria": "Botellas y termos",
-    "pagina": 39,
-    "opciones": []
+    "opciones": [],
+    "pagina": 39
   },
   {
     "id": 141,
@@ -1312,8 +1303,8 @@
     "precio": 6000,
     "imagen": "vaso_infantil_con_tapa_03.png",
     "categoria": "Botellas y termos",
-    "pagina": 40,
-    "opciones": []
+    "opciones": [],
+    "pagina": 40
   },
   {
     "id": 142,
@@ -1321,8 +1312,8 @@
     "precio": 7000,
     "imagen": "botella_infantil_01.png",
     "categoria": "Botellas y termos",
-    "pagina": 40,
-    "opciones": []
+    "opciones": [],
+    "pagina": 40
   },
   {
     "id": 143,
@@ -1330,8 +1321,8 @@
     "precio": 7000,
     "imagen": "botella_infantil_02.png",
     "categoria": "Botellas y termos",
-    "pagina": 40,
-    "opciones": []
+    "opciones": [],
+    "pagina": 40
   },
   {
     "id": 144,
@@ -1339,8 +1330,8 @@
     "precio": 5000,
     "imagen": "botella_infantil_03.png",
     "categoria": "Botellas y termos",
-    "pagina": 40,
-    "opciones": []
+    "opciones": [],
+    "pagina": 40
   },
   {
     "id": 145,
@@ -1348,8 +1339,8 @@
     "precio": 5000,
     "imagen": "taza_infantil_04.png",
     "categoria": "Tazas y vasos",
-    "pagina": 40,
-    "opciones": []
+    "opciones": [],
+    "pagina": 40
   },
   {
     "id": 146,
@@ -1357,8 +1348,8 @@
     "precio": 6000,
     "imagen": "taza_infantil_05.png",
     "categoria": "Tazas y vasos",
-    "pagina": 40,
-    "opciones": []
+    "opciones": [],
+    "pagina": 40
   },
   {
     "id": 147,
@@ -1366,8 +1357,8 @@
     "precio": 7000,
     "imagen": "taza_infantil_06.png",
     "categoria": "Tazas y vasos",
-    "pagina": 40,
-    "opciones": []
+    "opciones": [],
+    "pagina": 40
   },
   {
     "id": 148,
@@ -1375,8 +1366,8 @@
     "precio": 7990,
     "imagen": "taza_infantil_07.png",
     "categoria": "Tazas y vasos",
-    "pagina": 40,
-    "opciones": []
+    "opciones": [],
+    "pagina": 40
   },
   {
     "id": 149,
@@ -1384,8 +1375,8 @@
     "precio": 3000,
     "imagen": "recipientes_para_colacion_01.png",
     "categoria": "Colación",
-    "pagina": 41,
-    "opciones": []
+    "opciones": [],
+    "pagina": 41
   },
   {
     "id": 150,
@@ -1393,8 +1384,8 @@
     "precio": 2500,
     "imagen": "recipientes_para_colacion_02.png",
     "categoria": "Colación",
-    "pagina": 41,
-    "opciones": []
+    "opciones": [],
+    "pagina": 41
   },
   {
     "id": 151,
@@ -1402,8 +1393,8 @@
     "precio": 6500,
     "imagen": "recipientes_para_colacion_03.png",
     "categoria": "Colación",
-    "pagina": 41,
-    "opciones": []
+    "opciones": [],
+    "pagina": 41
   },
   {
     "id": 152,
@@ -1411,8 +1402,8 @@
     "precio": 4000,
     "imagen": "contenedores_plasticos_02.png",
     "categoria": "Colación",
-    "pagina": 41,
-    "opciones": []
+    "opciones": [],
+    "pagina": 41
   },
   {
     "id": 153,
@@ -1420,8 +1411,8 @@
     "precio": 3400,
     "imagen": "contenedores_plasticos_03.png",
     "categoria": "Colación",
-    "pagina": 41,
-    "opciones": []
+    "opciones": [],
+    "pagina": 41
   },
   {
     "id": 154,
@@ -1429,8 +1420,8 @@
     "precio": 2700,
     "imagen": "contenedores_plasticos_04.png",
     "categoria": "Colación",
-    "pagina": 41,
-    "opciones": []
+    "opciones": [],
+    "pagina": 41
   },
   {
     "id": 155,
@@ -1438,8 +1429,8 @@
     "precio": 3150,
     "imagen": "contenedores_plasticos_05.png",
     "categoria": "Colación",
-    "pagina": 42,
-    "opciones": []
+    "opciones": [],
+    "pagina": 42
   },
   {
     "id": 156,
@@ -1447,8 +1438,8 @@
     "precio": 2950,
     "imagen": "contenedores_plasticos_06.png",
     "categoria": "Colación",
-    "pagina": 42,
-    "opciones": []
+    "opciones": [],
+    "pagina": 42
   },
   {
     "id": 157,
@@ -1456,8 +1447,8 @@
     "precio": 2500,
     "imagen": "contenedores_plasticos_07.png",
     "categoria": "Colación",
-    "pagina": 42,
-    "opciones": []
+    "opciones": [],
+    "pagina": 42
   },
   {
     "id": 158,
@@ -1465,8 +1456,8 @@
     "precio": 5900,
     "imagen": "contenedores_plasticos_08.png",
     "categoria": "Colación",
-    "pagina": 42,
-    "opciones": []
+    "opciones": [],
+    "pagina": 42
   },
   {
     "id": 159,
@@ -1474,8 +1465,8 @@
     "precio": 5800,
     "imagen": "contenedores_plasticos_09.png",
     "categoria": "Colación",
-    "pagina": 42,
-    "opciones": []
+    "opciones": [],
+    "pagina": 42
   },
   {
     "id": 160,
@@ -1483,8 +1474,8 @@
     "precio": 7150,
     "imagen": "contenedores_plasticos_10.png",
     "categoria": "Colación",
-    "pagina": 42,
-    "opciones": []
+    "opciones": [],
+    "pagina": 42
   },
   {
     "id": 161,
@@ -1492,8 +1483,8 @@
     "precio": 4500,
     "imagen": "tazas_colores_01.png",
     "categoria": "Tazas y vasos",
-    "pagina": 43,
-    "opciones": []
+    "opciones": [],
+    "pagina": 43
   },
   {
     "id": 162,
@@ -1501,8 +1492,8 @@
     "precio": 4000,
     "imagen": "tazas_promocionales_03.png",
     "categoria": "Tazas y vasos",
-    "pagina": 43,
-    "opciones": []
+    "opciones": [],
+    "pagina": 43
   },
   {
     "id": 163,
@@ -1510,8 +1501,8 @@
     "precio": 5000,
     "imagen": "tazas_decorativas_01.png",
     "categoria": "Tazas y vasos",
-    "pagina": 43,
-    "opciones": []
+    "opciones": [],
+    "pagina": 43
   },
   {
     "id": 164,
@@ -1519,8 +1510,8 @@
     "precio": 6000,
     "imagen": "tazas_decorativas_02.png",
     "categoria": "Tazas y vasos",
-    "pagina": 43,
-    "opciones": []
+    "opciones": [],
+    "pagina": 43
   },
   {
     "id": 165,
@@ -1528,8 +1519,8 @@
     "precio": 5000,
     "imagen": "tazas_infantiles_02.png",
     "categoria": "Tazas y vasos",
-    "pagina": 43,
-    "opciones": []
+    "opciones": [],
+    "pagina": 43
   },
   {
     "id": 166,
@@ -1537,8 +1528,8 @@
     "precio": 5000,
     "imagen": "taza_infantil_08.png",
     "categoria": "Tazas y vasos",
-    "pagina": 44,
-    "opciones": []
+    "opciones": [],
+    "pagina": 44
   },
   {
     "id": 167,
@@ -1546,8 +1537,8 @@
     "precio": 7000,
     "imagen": "tazas_colores_02.png",
     "categoria": "Tazas y vasos",
-    "pagina": 44,
-    "opciones": []
+    "opciones": [],
+    "pagina": 44
   },
   {
     "id": 168,
@@ -1555,8 +1546,8 @@
     "precio": 5990,
     "imagen": "taza_decorativa_01.png",
     "categoria": "Tazas y vasos",
-    "pagina": 44,
-    "opciones": []
+    "opciones": [],
+    "pagina": 44
   },
   {
     "id": 169,
@@ -1564,8 +1555,8 @@
     "precio": 5990,
     "imagen": "taza_infantil_09.png",
     "categoria": "Tazas y vasos",
-    "pagina": 44,
-    "opciones": []
+    "opciones": [],
+    "pagina": 44
   },
   {
     "id": 170,
@@ -1573,8 +1564,8 @@
     "precio": 4500,
     "imagen": "taza_infantil_10.png",
     "categoria": "Tazas y vasos",
-    "pagina": 44,
-    "opciones": []
+    "opciones": [],
+    "pagina": 44
   },
   {
     "id": 171,
@@ -1582,8 +1573,8 @@
     "precio": 5000,
     "imagen": "taza_infantil_11.png",
     "categoria": "Tazas y vasos",
-    "pagina": 44,
-    "opciones": []
+    "opciones": [],
+    "pagina": 44
   },
   {
     "id": 172,
@@ -1591,8 +1582,8 @@
     "precio": 5000,
     "imagen": "tazas_decorativas_03.png",
     "categoria": "Tazas y vasos",
-    "pagina": 44,
-    "opciones": []
+    "opciones": [],
+    "pagina": 44
   },
   {
     "id": 173,
@@ -1600,8 +1591,8 @@
     "precio": 8000,
     "imagen": "vasos_con_tapa_y_bombilla_01.png",
     "categoria": "Tazas y vasos",
-    "pagina": 45,
-    "opciones": []
+    "opciones": [],
+    "pagina": 45
   },
   {
     "id": 174,
@@ -1609,8 +1600,8 @@
     "precio": 8000,
     "imagen": "vasos_con_tapa_y_bombilla_02.png",
     "categoria": "Tazas y vasos",
-    "pagina": 45,
-    "opciones": []
+    "opciones": [],
+    "pagina": 45
   },
   {
     "id": 175,
@@ -1618,8 +1609,8 @@
     "precio": 8000,
     "imagen": "vasos_con_tapa_y_bombilla_03.png",
     "categoria": "Tazas y vasos",
-    "pagina": 45,
-    "opciones": []
+    "opciones": [],
+    "pagina": 45
   },
   {
     "id": 176,
@@ -1627,8 +1618,8 @@
     "precio": 14990,
     "imagen": "vasos_con_tapa_y_bombilla_04.png",
     "categoria": "Tazas y vasos",
-    "pagina": 45,
-    "opciones": []
+    "opciones": [],
+    "pagina": 45
   },
   {
     "id": 177,
@@ -1636,8 +1627,8 @@
     "precio": 2000,
     "imagen": "producto_sin_identificar_91_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 15,
-    "opciones": []
+    "opciones": [],
+    "pagina": 15
   },
   {
     "id": 178,
@@ -1645,8 +1636,8 @@
     "precio": 2000,
     "imagen": "producto_sin_identificar_92_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 15,
-    "opciones": []
+    "opciones": [],
+    "pagina": 15
   },
   {
     "id": 179,
@@ -1654,8 +1645,8 @@
     "precio": 2000,
     "imagen": "producto_sin_identificar_93_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 15,
-    "opciones": []
+    "opciones": [],
+    "pagina": 15
   },
   {
     "id": 180,
@@ -1663,8 +1654,8 @@
     "precio": 2000,
     "imagen": "producto_sin_identificar_94_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 15,
-    "opciones": []
+    "opciones": [],
+    "pagina": 15
   },
   {
     "id": 181,
@@ -1672,8 +1663,8 @@
     "precio": 2000,
     "imagen": "producto_sin_identificar_95_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 15,
-    "opciones": []
+    "opciones": [],
+    "pagina": 15
   },
   {
     "id": 182,
@@ -1681,8 +1672,8 @@
     "precio": 1750,
     "imagen": "producto_sin_identificar_96_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 15,
-    "opciones": []
+    "opciones": [],
+    "pagina": 15
   },
   {
     "id": 183,
@@ -1690,8 +1681,8 @@
     "precio": 1750,
     "imagen": "producto_sin_identificar_97_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 15,
-    "opciones": []
+    "opciones": [],
+    "pagina": 15
   },
   {
     "id": 184,
@@ -1699,8 +1690,8 @@
     "precio": 1750,
     "imagen": "producto_sin_identificar_98_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 15,
-    "opciones": []
+    "opciones": [],
+    "pagina": 15
   },
   {
     "id": 185,
@@ -1708,8 +1699,8 @@
     "precio": 1750,
     "imagen": "producto_sin_identificar_99_01.png",
     "categoria": "Limpiapisos",
-    "pagina": 15,
-    "opciones": []
+    "opciones": [],
+    "pagina": 15
   },
   {
     "id": 186,
@@ -1717,8 +1708,8 @@
     "precio": 2990,
     "imagen": "limpiador_en_crema_alileda_750gr.png",
     "categoria": "Limpiadores",
-    "pagina": 14,
-    "opciones": []
+    "opciones": [],
+    "pagina": 14
   },
   {
     "id": 187,
@@ -1726,8 +1717,8 @@
     "precio": 3000,
     "imagen": "limpiador_en_crema_cif_500ml.png",
     "categoria": "Limpiadores",
-    "pagina": 14,
-    "opciones": []
+    "opciones": [],
+    "pagina": 14
   },
   {
     "id": 188,
@@ -1735,8 +1726,8 @@
     "precio": 3000,
     "imagen": "limpiador_en_crema_cif_limon_500ml.png",
     "categoria": "Limpiadores",
-    "pagina": 14,
-    "opciones": []
+    "opciones": [],
+    "pagina": 14
   },
   {
     "id": 189,
@@ -1744,8 +1735,8 @@
     "precio": 2650,
     "imagen": "limpiador_en_crema_wyn_750gr.png",
     "categoria": "Limpiadores",
-    "pagina": 14,
-    "opciones": []
+    "opciones": [],
+    "pagina": 14
   },
   {
     "id": 190,
@@ -1753,8 +1744,8 @@
     "precio": 2000,
     "imagen": "limpiapisos_excel_limon_900ml.png",
     "categoria": "Limpiapisos",
-    "pagina": 15,
-    "opciones": []
+    "opciones": [],
+    "pagina": 15
   },
   {
     "id": 191,
@@ -1762,8 +1753,8 @@
     "precio": 2650,
     "imagen": "lustramueble_aileda_250ml.png",
     "categoria": "Limpiadores",
-    "pagina": 14,
-    "opciones": []
+    "opciones": [],
+    "pagina": 14
   },
   {
     "id": 192,
@@ -1771,8 +1762,8 @@
     "precio": 2300,
     "imagen": "lustramueble_biodegradable_250ml.png",
     "categoria": "Limpiadores",
-    "pagina": 14,
-    "opciones": []
+    "opciones": [],
+    "pagina": 14
   },
   {
     "id": 193,
@@ -1780,8 +1771,8 @@
     "precio": 2550,
     "imagen": "lustramueble_excell_250ml.png",
     "categoria": "Limpiadores",
-    "pagina": 14,
-    "opciones": []
+    "opciones": [],
+    "pagina": 14
   },
   {
     "id": 194,
@@ -1789,8 +1780,8 @@
     "precio": 2300,
     "imagen": "lustramueble_lavanda_virginia_250ml.png",
     "categoria": "Limpiadores",
-    "pagina": 14,
-    "opciones": []
+    "opciones": [],
+    "pagina": 14
   },
   {
     "id": 195,
@@ -1798,8 +1789,8 @@
     "precio": 2300,
     "imagen": "lustramueble_vainilla_virginia_250ml.png",
     "categoria": "Limpiadores",
-    "pagina": 14,
-    "opciones": []
+    "opciones": [],
+    "pagina": 14
   },
   {
     "id": 196,
@@ -1807,7 +1798,6 @@
     "precio": 1400,
     "imagen": "noble_22mt_x6.png",
     "categoria": "Papeles",
-    "pagina": 4,
     "opciones": [
       {
         "nombre": "Pack x4",
@@ -1817,7 +1807,8 @@
         "nombre": "Pack x8",
         "precio": 10800
       }
-    ]
+    ],
+    "pagina": 4
   },
   {
     "id": 197,
@@ -1825,7 +1816,6 @@
     "precio": 1590,
     "imagen": "noble_23mt_x6.png",
     "categoria": "Papeles",
-    "pagina": 4,
     "opciones": [
       {
         "nombre": "Pack x4",
@@ -1835,7 +1825,8 @@
         "nombre": "Pack x8",
         "precio": 12400
       }
-    ]
+    ],
+    "pagina": 4
   },
   {
     "id": 198,
@@ -1843,7 +1834,6 @@
     "precio": 1400,
     "imagen": "nova_x3.png",
     "categoria": "Papeles",
-    "pagina": 5,
     "opciones": [
       {
         "nombre": "Pack x4",
@@ -1853,7 +1843,8 @@
         "nombre": "Pack x8",
         "precio": 10000
       }
-    ]
+    ],
+    "pagina": 5
   },
   {
     "id": 199,
@@ -1861,7 +1852,6 @@
     "precio": 3500,
     "imagen": "nova_xl_x1.png",
     "categoria": "Papeles",
-    "pagina": 5,
     "opciones": [
       {
         "nombre": "Pack x4",
@@ -1871,7 +1861,8 @@
         "nombre": "Pack x8",
         "precio": 24000
       }
-    ]
+    ],
+    "pagina": 5
   },
   {
     "id": 200,
@@ -1879,7 +1870,6 @@
     "precio": 10000,
     "imagen": "omo_liquido_quickwash_oudor_1_8lt.png",
     "categoria": "Detergentes",
-    "pagina": 6,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -1889,7 +1879,8 @@
         "nombre": "Pack x6",
         "precio": 40000
       }
-    ]
+    ],
+    "pagina": 6
   },
   {
     "id": 201,
@@ -1897,7 +1888,6 @@
     "precio": 10000,
     "imagen": "omo_liquido_quickwash_speed_1_8lt.png",
     "categoria": "Detergentes",
-    "pagina": 6,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -1907,7 +1897,8 @@
         "nombre": "Pack x6",
         "precio": 40000
       }
-    ]
+    ],
+    "pagina": 6
   },
   {
     "id": 202,
@@ -1915,7 +1906,6 @@
     "precio": 6000,
     "imagen": "omo_piel_sensible_para_diluir_500ml.png",
     "categoria": "Detergentes",
-    "pagina": 6,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -1925,7 +1915,8 @@
         "nombre": "Pack x12",
         "precio": 50000
       }
-    ]
+    ],
+    "pagina": 6
   },
   {
     "id": 203,
@@ -1933,7 +1924,6 @@
     "precio": 6000,
     "imagen": "omo_ultra_concentrado_para_diluir_500ml.png",
     "categoria": "Detergentes",
-    "pagina": 6,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -1943,7 +1933,8 @@
         "nombre": "Pack x12",
         "precio": 50000
       }
-    ]
+    ],
+    "pagina": 6
   },
   {
     "id": 204,
@@ -1951,7 +1942,6 @@
     "precio": 1200,
     "imagen": "omo_ultra_power_400ml.png",
     "categoria": "Detergentes",
-    "pagina": 6,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -1961,7 +1951,8 @@
         "nombre": "Pack x12",
         "precio": 12200
       }
-    ]
+    ],
+    "pagina": 6
   },
   {
     "id": 205,
@@ -1969,7 +1960,6 @@
     "precio": 2200,
     "imagen": "ovella_50mt_x4.png",
     "categoria": "Papeles",
-    "pagina": 5,
     "opciones": [
       {
         "nombre": "Pack x4",
@@ -1979,7 +1969,8 @@
         "nombre": "Pack x8",
         "precio": 15500
       }
-    ]
+    ],
+    "pagina": 5
   },
   {
     "id": 206,
@@ -1987,7 +1978,6 @@
     "precio": 3000,
     "imagen": "ovella_xl_x1.png",
     "categoria": "Papeles",
-    "pagina": 5,
     "opciones": [
       {
         "nombre": "Pack x4",
@@ -1997,7 +1987,8 @@
         "nombre": "Pack x6",
         "precio": 17500
       }
-    ]
+    ],
+    "pagina": 5
   },
   {
     "id": 207,
@@ -2005,7 +1996,6 @@
     "precio": 1200,
     "imagen": "papel_absorbente_abolengo_x3.png",
     "categoria": "Papeles",
-    "pagina": 5,
     "opciones": [
       {
         "nombre": "Pack x4",
@@ -2015,7 +2005,8 @@
         "nombre": "Pack x8",
         "precio": 9200
       }
-    ]
+    ],
+    "pagina": 5
   },
   {
     "id": 208,
@@ -2023,7 +2014,6 @@
     "precio": 3200,
     "imagen": "papel_absorbente_abolengo_xl_x1.png",
     "categoria": "Papeles",
-    "pagina": 5,
     "opciones": [
       {
         "nombre": "Pack x4",
@@ -2033,7 +2023,8 @@
         "nombre": "Pack x6",
         "precio": 18200
       }
-    ]
+    ],
+    "pagina": 5
   },
   {
     "id": 209,
@@ -2041,7 +2032,6 @@
     "precio": 1600,
     "imagen": "papel_higienico_confort_22mt_x4.png",
     "categoria": "Papeles",
-    "pagina": 4,
     "opciones": [
       {
         "nombre": "Pack x4",
@@ -2055,7 +2045,8 @@
         "nombre": "Pack x12",
         "precio": 16600
       }
-    ]
+    ],
+    "pagina": 4
   },
   {
     "id": 210,
@@ -2063,7 +2054,6 @@
     "precio": 2600,
     "imagen": "papel_higienico_elite_50mt_x4.png",
     "categoria": "Papeles",
-    "pagina": 4,
     "opciones": [
       {
         "nombre": "Pack x4",
@@ -2073,7 +2063,8 @@
         "nombre": "Pack x8",
         "precio": 20800
       }
-    ]
+    ],
+    "pagina": 4
   },
   {
     "id": 211,
@@ -2081,7 +2072,6 @@
     "precio": 2700,
     "imagen": "papel_higienico_favorita_50mt_x4.png",
     "categoria": "Papeles",
-    "pagina": 4,
     "opciones": [
       {
         "nombre": "Pack x4",
@@ -2091,7 +2081,8 @@
         "nombre": "Pack x8",
         "precio": 18500
       }
-    ]
+    ],
+    "pagina": 4
   },
   {
     "id": 212,
@@ -2099,13 +2090,13 @@
     "precio": 9700,
     "imagen": "pa_ales_adulto_emumed_g_x20.png",
     "categoria": "Pañales",
-    "pagina": 12,
     "opciones": [
       {
         "nombre": "Pack x4",
         "precio": 37000
       }
-    ]
+    ],
+    "pagina": 12
   },
   {
     "id": 213,
@@ -2113,13 +2104,13 @@
     "precio": 9700,
     "imagen": "pa_ales_adulto_emumed_m_x20.png",
     "categoria": "Pañales",
-    "pagina": 12,
     "opciones": [
       {
         "nombre": "Pack x4",
         "precio": 37000
       }
-    ]
+    ],
+    "pagina": 12
   },
   {
     "id": 214,
@@ -2127,7 +2118,6 @@
     "precio": 3600,
     "imagen": "pa_ales_babysec_mediano_x20.png",
     "categoria": "Pañales",
-    "pagina": 10,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -2137,7 +2127,8 @@
         "nombre": "Pack x8",
         "precio": 26390
       }
-    ]
+    ],
+    "pagina": 10
   },
   {
     "id": 215,
@@ -2145,7 +2136,6 @@
     "precio": 3600,
     "imagen": "pa_ales_babysec_peque_o_x20.png",
     "categoria": "Pañales",
-    "pagina": 10,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -2155,7 +2145,8 @@
         "nombre": "Pack x8",
         "precio": 26390
       }
-    ]
+    ],
+    "pagina": 10
   },
   {
     "id": 216,
@@ -2163,7 +2154,6 @@
     "precio": 3600,
     "imagen": "pa_ales_babysec_x18_grandes.png",
     "categoria": "Pañales",
-    "pagina": 10,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -2173,7 +2163,8 @@
         "nombre": "Pack x8",
         "precio": 26390
       }
-    ]
+    ],
+    "pagina": 10
   },
   {
     "id": 217,
@@ -2181,7 +2172,6 @@
     "precio": 3600,
     "imagen": "pa_ales_babysec_xg_x14.png",
     "categoria": "Pañales",
-    "pagina": 10,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -2191,7 +2181,8 @@
         "nombre": "Pack x8",
         "precio": 26390
       }
-    ]
+    ],
+    "pagina": 10
   },
   {
     "id": 218,
@@ -2199,7 +2190,6 @@
     "precio": 3600,
     "imagen": "pa_ales_babysec_xxg_x14.png",
     "categoria": "Pañales",
-    "pagina": 10,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -2209,7 +2199,8 @@
         "nombre": "Pack x8",
         "precio": 26390
       }
-    ]
+    ],
+    "pagina": 10
   },
   {
     "id": 219,
@@ -2217,7 +2208,6 @@
     "precio": 3600,
     "imagen": "pa_ales_babysec_xxxg_x14.png",
     "categoria": "Pañales",
-    "pagina": 10,
     "opciones": [
       {
         "nombre": "Pack x3",
@@ -2227,7 +2217,8 @@
         "nombre": "Pack x8",
         "precio": 26390
       }
-    ]
+    ],
+    "pagina": 10
   },
   {
     "id": 220,
@@ -2235,8 +2226,8 @@
     "precio": 11590,
     "imagen": "pa_ales_para_adulto_cotidian_incontinencia_fuerte_g_x20.png",
     "categoria": "Pañales",
-    "pagina": 13,
-    "opciones": []
+    "opciones": [],
+    "pagina": 13
   },
   {
     "id": 221,
@@ -2244,8 +2235,8 @@
     "precio": 11590,
     "imagen": "pa_ales_para_adulto_cotidian_incontinencia_fuerte_m_x20.png",
     "categoria": "Pañales",
-    "pagina": 13,
-    "opciones": []
+    "opciones": [],
+    "pagina": 13
   },
   {
     "id": 222,
@@ -2253,8 +2244,8 @@
     "precio": 11990,
     "imagen": "ropa_interior_desechable_cotidian_g_y_xg_x16.png",
     "categoria": "Pañales",
-    "pagina": 12,
-    "opciones": []
+    "opciones": [],
+    "pagina": 12
   },
   {
     "id": 223,
@@ -2262,8 +2253,8 @@
     "precio": 11990,
     "imagen": "ropa_interior_desechable_cotidian_pm_x16.png",
     "categoria": "Pañales",
-    "pagina": 12,
-    "opciones": []
+    "opciones": [],
+    "pagina": 12
   },
   {
     "id": 224,
@@ -2271,13 +2262,13 @@
     "precio": 11100,
     "imagen": "ropa_interior_desechable_emumed_g_x18.png",
     "categoria": "Pañales",
-    "pagina": 12,
     "opciones": [
       {
         "nombre": "Pack x4",
         "precio": 42500
       }
-    ]
+    ],
+    "pagina": 12
   },
   {
     "id": 225,
@@ -2285,13 +2276,13 @@
     "precio": 11100,
     "imagen": "ropa_interior_desechable_emumed_m_x18.png",
     "categoria": "Pañales",
-    "pagina": 12,
     "opciones": [
       {
         "nombre": "Pack x4",
         "precio": 42500
       }
-    ]
+    ],
+    "pagina": 12
   },
   {
     "id": 226,
@@ -2299,8 +2290,8 @@
     "precio": 13000,
     "imagen": "ropa_interior_desechable_mujer_g_y_xg_x16.png",
     "categoria": "Higiene personal",
-    "pagina": 13,
-    "opciones": []
+    "opciones": [],
+    "pagina": 13
   },
   {
     "id": 227,
@@ -2308,9 +2299,8 @@
     "precio": 1500,
     "imagen": "scott_amoras_x6.png",
     "categoria": "Papeles",
-    "pagina": 4,
     "opciones": [],
-    "revision": "PDF pág. 4: pack x4 $9.000 y x8 $13.500, revisar (superan el precio unitario multiplicado)."
+    "pagina": 4
   },
   {
     "id": 228,
@@ -2318,13 +2308,13 @@
     "precio": 2100,
     "imagen": "suavizante_aileda_classic_1lt.png",
     "categoria": "Suavizantes",
-    "pagina": 9,
     "opciones": [
       {
         "nombre": "Pack x3",
         "precio": 6100
       }
-    ]
+    ],
+    "pagina": 9
   },
   {
     "id": 229,
@@ -2332,13 +2322,13 @@
     "precio": 4990,
     "imagen": "suavizante_aloe_vera_1lt.png",
     "categoria": "Suavizantes",
-    "pagina": 9,
     "opciones": [
       {
         "nombre": "Pack x3",
         "precio": 12000
       }
-    ]
+    ],
+    "pagina": 9
   },
   {
     "id": 230,
@@ -2346,8 +2336,8 @@
     "precio": 3000,
     "imagen": "suavizante_comfort_energia_floral_500ml.png",
     "categoria": "Suavizantes",
-    "pagina": 8,
-    "opciones": []
+    "opciones": [],
+    "pagina": 8
   },
   {
     "id": 231,
@@ -2355,8 +2345,8 @@
     "precio": 6500,
     "imagen": "suavizante_comfort_frescor_intenso_1lt.png",
     "categoria": "Suavizantes",
-    "pagina": 8,
-    "opciones": []
+    "opciones": [],
+    "pagina": 8
   },
   {
     "id": 232,
@@ -2364,8 +2354,8 @@
     "precio": 3000,
     "imagen": "suavizante_comfort_lavanda_500ml.png",
     "categoria": "Suavizantes",
-    "pagina": 8,
-    "opciones": []
+    "opciones": [],
+    "pagina": 8
   },
   {
     "id": 233,
@@ -2373,13 +2363,13 @@
     "precio": 2500,
     "imagen": "suavizante_downy_brisa_de_verano_350ml.png",
     "categoria": "Suavizantes",
-    "pagina": 8,
     "opciones": [
       {
         "nombre": "Pack x3",
         "precio": 6000
       }
-    ]
+    ],
+    "pagina": 8
   },
   {
     "id": 234,
@@ -2387,13 +2377,13 @@
     "precio": 3490,
     "imagen": "suavizante_downy_brisa_de_verano_500ml.png",
     "categoria": "Suavizantes",
-    "pagina": 8,
     "opciones": [
       {
         "nombre": "Pack x3",
         "precio": 9500
       }
-    ]
+    ],
+    "pagina": 8
   },
   {
     "id": 235,
@@ -2401,13 +2391,13 @@
     "precio": 2500,
     "imagen": "suavizante_downy_brisa_tropical_350ml.png",
     "categoria": "Suavizantes",
-    "pagina": 8,
     "opciones": [
       {
         "nombre": "Pack x3",
         "precio": 6000
       }
-    ]
+    ],
+    "pagina": 8
   },
   {
     "id": 236,
@@ -2415,13 +2405,13 @@
     "precio": 3490,
     "imagen": "suavizante_downy_brisa_tropical_500ml.png",
     "categoria": "Suavizantes",
-    "pagina": 8,
     "opciones": [
       {
         "nombre": "Pack x3",
         "precio": 9500
       }
-    ]
+    ],
+    "pagina": 8
   },
   {
     "id": 237,
@@ -2429,13 +2419,13 @@
     "precio": 2700,
     "imagen": "suavizante_soft_clasico_1lt.png",
     "categoria": "Suavizantes",
-    "pagina": 9,
     "opciones": [
       {
         "nombre": "Pack x3",
         "precio": 7500
       }
-    ]
+    ],
+    "pagina": 9
   },
   {
     "id": 238,
@@ -2443,69 +2433,67 @@
     "precio": 3100,
     "imagen": "suavizante_soft_piel_sensible_1lt.png",
     "categoria": "Suavizantes",
-    "pagina": 9,
     "opciones": [
       {
         "nombre": "Pack x3",
         "precio": 8850
       }
-    ]
+    ],
+    "pagina": 9
   },
   {
     "id": 239,
     "nombre": "Babysec Super Premium Flex Care XXG · 27 un.",
     "precio": 3900,
-    "categoria": "Pañales",
-    "pagina": 11,
     "imagen": "babysec_super_premium_flex_xxg.png",
+    "categoria": "Pañales",
     "opciones": [
       {
         "nombre": "Pack x8",
         "precio": 28300
       }
     ],
-    "revision": "PDF pág. 11: pack x3 $3.600, revisar antes de publicar."
+    "pagina": 11
   },
   {
     "id": 240,
     "nombre": "Babysec Super Premium Comfort Care G · 38 un.",
     "precio": 3900,
-    "categoria": "Pañales",
-    "pagina": 11,
     "imagen": "babysec_super_premium_comfort_g.png",
+    "categoria": "Pañales",
     "opciones": [
       {
         "nombre": "Pack x8",
         "precio": 28300
       }
     ],
-    "revision": "PDF pág. 11: pack x3 $3.600, revisar antes de publicar."
+    "pagina": 11
   },
   {
     "id": 241,
     "nombre": "Vaso Tumbler Pink",
     "precio": 15990,
-    "categoria": "Fanáticos",
-    "pagina": 28,
     "imagen": "vaso_tumbler_pink.png",
-    "opciones": []
+    "categoria": "Fanáticos",
+    "opciones": [],
+    "pagina": 28
   },
   {
     "id": 242,
     "nombre": "Botella Mango Pink 650 ml",
     "precio": 15990,
-    "categoria": "Fanáticos",
-    "pagina": 28,
     "imagen": "botella_mango_pink_650ml.png",
-    "opciones": []
+    "categoria": "Fanáticos",
+    "opciones": [],
+    "pagina": 28
   },
   {
     "id": 243,
     "nombre": "Tazón Pink",
     "precio": 8500,
-    "categoria": "Fanáticos",
-    "pagina": 28,
     "imagen": "tazon_pink.png",
-    "opciones": []
+    "categoria": "Fanáticos",
+    "opciones": [],
+    "pagina": 28
   }
 ]
