@@ -1,14 +1,5 @@
 [
   {
-    "id": 1,
-    "nombre": "Apósitos Cotidian Unico X20",
-    "precio": 4000,
-    "imagen": "apositos_cotidian_unico_x20.png",
-    "categoria": "Higiene personal",
-    "opciones": [],
-    "pagina": 13
-  },
-  {
     "id": 2,
     "nombre": "Detergente Aileda para Diluir Blue 500ml",
     "precio": 2890,
